@@ -1,10 +1,24 @@
 {
-  "generated_at": "2026-11-27T23:50:28.052392+00:00",
+  "generated_at": "2026-11-28T18:44:54.434083+00:00",
   "feeds": {
     "BleepingComputer": {
       "name": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/feed/",
       "articles": [
+        {
+          "title": "College Board confirms data breach after unauthorized password changes",
+          "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+          "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
+          "date": "2026-11-28T17:45:59+00:00",
+          "source": "BleepingComputer"
+        },
+        {
+          "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+          "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+          "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+          "date": "2026-11-28T15:32:49+00:00",
+          "source": "BleepingComputer"
+        },
         {
           "title": "pCloud confirms password manager hack after suspicious login alerts",
           "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
@@ -94,20 +108,6 @@
           "link": "https://www.bleepingcomputer.com/news/security/nordvpn-black-friday-deal-get-78-percent-off-vpn-plans-in-2026/",
           "summary": "NordVPN's 2026 Black Friday and Cyber Monday deal is now live, offering savings of up to 78% on VPN subscriptions, plus three extra months of protection. [...]",
           "date": "2026-11-26T17:58:42+00:00",
-          "source": "BleepingComputer"
-        },
-        {
-          "title": "Fake paid expert interviews impersonate brands to steal Google logins",
-          "link": "https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/",
-          "summary": "An ongoing phishing campaign dubbed \"GoodGuys\" impersonates major brands, including Google, Nvidia, Accenture, and SpaceX, to steal corporate Google and Okta credentials using fake invitations to paid expert interviews and webinars. [...]",
-          "date": "2026-11-26T17:15:27+00:00",
-          "source": "BleepingComputer"
-        },
-        {
-          "title": "Remus malware steals Gmail messages via fake Google Sheets extension",
-          "link": "https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/",
-          "summary": "The Remus infostealer is stealing Gmail messages through a stealthy malicious Chrome extension, a capability the malware operators marketed as a zero-day exploit in Google's email service. [...]",
-          "date": "2026-11-26T15:23:28+00:00",
           "source": "BleepingComputer"
         }
       ]
@@ -981,6 +981,13 @@
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "articles": [
         {
+          "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+          "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+          "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in respo…",
+          "date": "2026-11-28T08:08:11+00:00",
+          "source": "The Hacker News"
+        },
+        {
           "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
           "link": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
           "summary": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea defense and military agreements. The previously undocumented incursion set, detailed by SOCRadar, has b…",
@@ -1321,13 +1328,6 @@
           "link": "https://thehackernews.com/2026/11/bazuka-android-malware-uses-fake-screen.html",
           "summary": "Cybersecurity researchers have disclosed details of a previously unknown Android malware framework called Bazuka that offers large language model (LLM) integration for victim management and control at scale. Dutch mobile security company ThreatFabric said it discovered the threat in late October 202…",
           "date": "2026-11-20T16:58:16+00:00",
-          "source": "The Hacker News"
-        },
-        {
-          "title": "Linux KVM Flaw CVE-2026-99312 Lets Guest VMs Access Host Memory on AMD Hosts",
-          "link": "https://thehackernews.com/2026/11/new-linux-kvm-flaw-cve-2026-99312-lets.html",
-          "summary": "A flaw in KVM, the hypervisor built into the Linux kernel, let researchers read about 127 GB of a cloud server's memory from inside a virtual machine of their own on DigitalOcean. On a shared server, that memory can include other customers' virtual machines. The flaw, tracked as CVE-2026-99312, affe…",
-          "date": "2026-11-20T12:20:00+00:00",
           "source": "The Hacker News"
         }
       ]
