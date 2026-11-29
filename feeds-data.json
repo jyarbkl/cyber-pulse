@@ -1,10 +1,24 @@
 {
-  "generated_at": "2026-11-28T22:18:29.972628+00:00",
+  "generated_at": "2026-11-29T19:04:53.325613+00:00",
   "feeds": {
     "BleepingComputer": {
       "name": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/feed/",
       "articles": [
+        {
+          "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+          "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+          "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
+          "date": "2026-11-29T15:16:42+00:00",
+          "source": "BleepingComputer"
+        },
+        {
+          "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+          "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+          "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]",
+          "date": "2026-11-29T14:20:29+00:00",
+          "source": "BleepingComputer"
+        },
         {
           "title": "College Board confirms data breach after unauthorized password changes",
           "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
@@ -94,20 +108,6 @@
           "link": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/",
           "summary": "​A 12-year-old critical vulnerability in the Linux kernel's Network File System (NFS) server, tracked as CVE-2026-99362, allows remote attackers to gain root privileges. [...]",
           "date": "2026-11-27T08:06:58+00:00",
-          "source": "BleepingComputer"
-        },
-        {
-          "title": "OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug",
-          "link": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/",
-          "summary": "OpenAI confirmed that it fixed a 'bug' that incorrectly discounted GPT-6.2 usage, which means you'll now hit GPT usage limits 40% faster than before. [...]",
-          "date": "2026-11-26T21:06:22+00:00",
-          "source": "BleepingComputer"
-        },
-        {
-          "title": "NordVPN Black Friday Deal: Get 78% off VPN plans in 2026",
-          "link": "https://www.bleepingcomputer.com/news/security/nordvpn-black-friday-deal-get-78-percent-off-vpn-plans-in-2026/",
-          "summary": "NordVPN's 2026 Black Friday and Cyber Monday deal is now live, offering savings of up to 78% on VPN subscriptions, plus three extra months of protection. [...]",
-          "date": "2026-11-26T17:58:42+00:00",
           "source": "BleepingComputer"
         }
       ]
@@ -905,6 +905,13 @@
       "url": "https://www.securityweek.com/feed/",
       "articles": [
         {
+          "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+          "link": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+          "summary": "The incident is under investigation with the White House’s National Security Council and Homeland Security Council. The post Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted appeared first on SecurityWeek .",
+          "date": "2026-11-29T08:30:58+00:00",
+          "source": "SecurityWeek"
+        },
+        {
           "title": "In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities",
           "link": "https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/",
           "summary": "Noteworthy stories that might have slipped under the radar: RansomwareHelp accused of profiting from ransom payments, USDA payment systems breach, cybersecurity firm Radware hacked. The post In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities appeared first on SecurityWee…",
@@ -965,13 +972,6 @@
           "link": "https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/",
           "summary": "A hacker used a compromised employee GitHub account to push malicious code and steal customer records, but vaults were not accessed. The post 1Password Breach Exposes Customer Data, Internal Source Code appeared first on SecurityWeek .",
           "date": "2026-11-26T08:32:10+00:00",
-          "source": "SecurityWeek"
-        },
-        {
-          "title": "Two Newly Disclosed GeoServer Vulnerabilities Under Attack",
-          "link": "https://www.securityweek.com/two-newly-disclosed-geoserver-vulnerabilities-under-attack/",
-          "summary": "Attackers are probing GeoServer instances for two high-severity flaws that can be chained with other bugs for unauthenticated RCE. The post Two Newly Disclosed GeoServer Vulnerabilities Under Attack appeared first on SecurityWeek .",
-          "date": "2026-11-25T15:27:36+00:00",
           "source": "SecurityWeek"
         }
       ]
@@ -1781,6 +1781,27 @@
       "url": "https://isc.sans.edu/rssfeed.xml",
       "articles": [
         {
+          "title": "Holiday Hack Challenge 2026 is Now Open, (Sun, Nov 29th)",
+          "link": "https://isc.sans.edu/diary/rss/33544",
+          "summary": "The \"SANS 2026 Holiday Hack Challengeâ„¢: The Pyramid on the Ice\" is now open and can be found here.",
+          "date": "2026-11-29T09:24:12+00:00",
+          "source": "SANS ISC"
+        },
+        {
+          "title": "&#x26;#xa;YARA-X 1.24.0 &#x26; YARA-X 1.25.0 Release, (Sun, Nov 29th)",
+          "link": "https://isc.sans.edu/diary/rss/33542",
+          "summary": "YARA-X&#;x26;#;39;s 1.24.0 release brings 8 improvements and 15 bugfixes.",
+          "date": "2026-11-29T09:23:32+00:00",
+          "source": "SANS ISC"
+        },
+        {
+          "title": "Wireshark 4.6.10 Released, (Sun, Nov 29th)",
+          "link": "https://isc.sans.edu/diary/rss/33540",
+          "summary": "Wireshark release 4.6.10 fixes 39 vulnerabilities and 14 bugs.",
+          "date": "2026-11-29T09:21:14+00:00",
+          "source": "SANS ISC"
+        },
+        {
           "title": "ISC Stormcast For Wednesday, November 25th, 2026 https://isc.sans.edu/podcastdetail/10194, (Wed, Nov 25th)",
           "link": "https://isc.sans.edu/diary/rss/33554",
           "summary": "",
@@ -1827,27 +1848,6 @@
           "link": "https://isc.sans.edu/diary/rss/33536",
           "summary": "",
           "date": "2026-11-19T02:00:03+00:00",
-          "source": "SANS ISC"
-        },
-        {
-          "title": "Treat Your Honeypot Analysis Like Code: Git, Pull Requests and a Human Gate for AI &#x5b;Guest Diary&#x5d;, (Wed, Nov 18th)",
-          "link": "https://isc.sans.edu/diary/rss/33534",
-          "summary": "[This is a Guest Diary by Kevin Truong, an ISC intern as part of the SANS.edu BACS program]",
-          "date": "2026-11-19T01:53:48+00:00",
-          "source": "SANS ISC"
-        },
-        {
-          "title": "Java4Shell, NGINX2Shell and more: Why we are not at \"Yellow\", (Wed, Nov 18th)",
-          "link": "https://isc.sans.edu/diary/rss/33532",
-          "summary": "About a month ago, we went to Infocon Yellow for the first time in a few years. We decided to address the php2shell vulnerability and alert our readers to its significant impact. Following php2shell, we had a number of vulnerabilities and events that may also have scored high enough to trigger an In…",
-          "date": "2026-11-18T19:54:50+00:00",
-          "source": "SANS ISC"
-        },
-        {
-          "title": "ISC Stormcast For Wednesday, November 18th, 2026 https://isc.sans.edu/podcastdetail/10184, (Wed, Nov 18th)",
-          "link": "https://isc.sans.edu/diary/rss/33528",
-          "summary": "",
-          "date": "2026-11-18T02:00:03+00:00",
           "source": "SANS ISC"
         }
       ]
