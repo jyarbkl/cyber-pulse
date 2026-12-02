@@ -1,10 +1,38 @@
 {
-  "generated_at": "2026-12-02T08:38:13.978254+00:00",
+  "generated_at": "2026-12-02T13:24:29.223268+00:00",
   "feeds": {
     "BleepingComputer": {
       "name": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/feed/",
       "articles": [
+        {
+          "title": "WhatsApp blocks logins on iPhones running older iOS versions",
+          "link": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
+          "summary": "WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices [...]",
+          "date": "2026-12-02T13:05:42+00:00",
+          "source": "BleepingComputer"
+        },
+        {
+          "title": "HPE warns of hardcoded credentials in Networking COP platform",
+          "link": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+          "summary": "Hewlett Packard Enterprise (HPE) released security updates to patch 21 vulnerabilities in its Networking Central On-Premises (COP) management platform, including two maximum-severity hardcoded credentials flaws. [...]",
+          "date": "2026-12-02T11:31:04+00:00",
+          "source": "BleepingComputer"
+        },
+        {
+          "title": "FBI warns of scammers impersonating European venture capitalists",
+          "link": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+          "summary": "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]",
+          "date": "2026-12-02T10:16:28+00:00",
+          "source": "BleepingComputer"
+        },
+        {
+          "title": "Google upgrades Android security and scam protection features",
+          "link": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
+          "summary": "Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engineering attacks. [...]",
+          "date": "2026-12-02T08:54:02+00:00",
+          "source": "BleepingComputer"
+        },
         {
           "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
           "link": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
@@ -80,34 +108,6 @@
           "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
           "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks. [...]",
           "date": "2026-12-01T10:47:28+00:00",
-          "source": "BleepingComputer"
-        },
-        {
-          "title": "Xerox replacing UK printer QR labels after old domain serves porn",
-          "link": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
-          "summary": "Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are affected and is advising customers not to use the QR codes while replacement labels are rolled out. [...]",
-          "date": "2026-12-01T07:00:00+00:00",
-          "source": "BleepingComputer"
-        },
-        {
-          "title": "New Google Authenticator update locks iOS 27 users out of accounts",
-          "link": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
-          "summary": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking some out of their online accounts. [...]",
-          "date": "2026-11-30T23:16:29+00:00",
-          "source": "BleepingComputer"
-        },
-        {
-          "title": "Turnitin confirms student data exposed in education platform breach",
-          "link": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
-          "summary": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [...]",
-          "date": "2026-11-30T21:26:26+00:00",
-          "source": "BleepingComputer"
-        },
-        {
-          "title": "German drugstore dm discloses Bazaarvoice customer data breach",
-          "link": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
-          "summary": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
-          "date": "2026-11-30T20:18:59+00:00",
           "source": "BleepingComputer"
         }
       ]
@@ -905,6 +905,41 @@
       "url": "https://www.securityweek.com/feed/",
       "articles": [
         {
+          "title": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
+          "link": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/",
+          "summary": "A breach at Proliance Surgeons claimed by Payouts King affects 1.69 million people, and Omni Insurance reports 1.49 million impacted. The post Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million appeared first on SecurityWeek .",
+          "date": "2026-12-02T13:11:38+00:00",
+          "source": "SecurityWeek"
+        },
+        {
+          "title": "Telegram, WhatsApp Urge Users to Immediately Update Older iPhones",
+          "link": "https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/",
+          "summary": "Citing a surge in malware infections, WhatsApp will require all users running vulnerable iOS versions to update. The post Telegram, WhatsApp Urge Users to Immediately Update Older iPhones appeared first on SecurityWeek .",
+          "date": "2026-12-02T11:50:57+00:00",
+          "source": "SecurityWeek"
+        },
+        {
+          "title": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
+          "link": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/",
+          "summary": "Foreign Affairs Minister Anita Anand said about 125,000 documents were affected in a breach. The post Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat appeared first on SecurityWeek .",
+          "date": "2026-12-02T11:33:56+00:00",
+          "source": "SecurityWeek"
+        },
+        {
+          "title": "Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",
+          "link": "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/",
+          "summary": "AI frameworks help attackers increase attack speed and scale, and some don’t follow rules of engagement. The post Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance appeared first on SecurityWeek .",
+          "date": "2026-12-02T10:55:11+00:00",
+          "source": "SecurityWeek"
+        },
+        {
+          "title": "UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round",
+          "link": "https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/",
+          "summary": "OpenAI’s GPT-6 and GPT-6.2 Astra models beat the most difficult cyber range built by the UK’s AI Security Institute (AISI). The post UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round appeared first on SecurityWeek .",
+          "date": "2026-12-02T10:47:13+00:00",
+          "source": "SecurityWeek"
+        },
+        {
           "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
           "link": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
           "summary": "The wealth management company said hackers accessed names, SSNs, account numbers, and other information. The post Osaic Wealth Data Breach Affects 3.3 Million Individuals appeared first on SecurityWeek .",
@@ -938,41 +973,6 @@
           "summary": "The threat actor hit over 400 organizations, stealing, validating, and stockpiling high-value credentials. The post React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation appeared first on SecurityWeek .",
           "date": "2026-12-01T11:22:16+00:00",
           "source": "SecurityWeek"
-        },
-        {
-          "title": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
-          "link": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/",
-          "summary": "The Office of the Chief Information Officer said the activity was detected over the past several weeks. The post Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline appeared first on SecurityWeek .",
-          "date": "2026-12-01T11:11:46+00:00",
-          "source": "SecurityWeek"
-        },
-        {
-          "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
-          "link": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/",
-          "summary": "Insufficient validation allows attackers to cause a website to download a malicious payload, leading to unauthenticated code execution. The post Critical WordPress WP Rocket Vulnerability Exploited Days After Patching appeared first on SecurityWeek .",
-          "date": "2026-12-01T10:59:57+00:00",
-          "source": "SecurityWeek"
-        },
-        {
-          "title": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
-          "link": "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/",
-          "summary": "Japan’s largest power producer confirms hackers stole 400 records, potentially including email addresses and business partner information. The post Hackers Exfiltrate Data From Japanese Power Giant JERA appeared first on SecurityWeek .",
-          "date": "2026-12-01T09:01:01+00:00",
-          "source": "SecurityWeek"
-        },
-        {
-          "title": "Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns",
-          "link": "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/",
-          "summary": "Anthropic is delaying the training of its latest artificial intelligence model by at least six weeks to make sure it meets safety standards. The post Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns appeared first on SecurityWeek .",
-          "date": "2026-12-01T06:56:20+00:00",
-          "source": "SecurityWeek"
-        },
-        {
-          "title": "pCloud Says Hackers Accessed Encrypted Password Manager Data",
-          "link": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/",
-          "summary": "pCloud says attackers could see user emails and an encrypted copy of pCloud Pass data but not the master passwords protecting it. The post pCloud Says Hackers Accessed Encrypted Password Manager Data appeared first on SecurityWeek .",
-          "date": "2026-11-30T18:55:41+00:00",
-          "source": "SecurityWeek"
         }
       ]
     },
@@ -980,6 +980,20 @@
       "name": "The Hacker News",
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "articles": [
+        {
+          "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
+          "link": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
+          "summary": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts from the bottom up, and that gap shapes how those teams thin…",
+          "date": "2026-12-02T11:30:00+00:00",
+          "source": "The Hacker News"
+        },
+        {
+          "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+          "link": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+          "summary": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server. Campaigns distributing the malware have targeted Android device users in Romania and the U.A.E. tow…",
+          "date": "2026-12-02T09:26:17+00:00",
+          "source": "The Hacker News"
+        },
         {
           "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
           "link": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
@@ -1314,20 +1328,6 @@
           "link": "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html",
           "summary": "Broadcom has shipped patches to address 23 vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Avi Load Balancer, including one critical bug that could be abused to bypass authentication. The critical vulnerability, tracked as CVE-2026-123903, is rated 9.8 out of 10.0 on the CVSS…",
           "date": "2026-11-24T13:28:26+00:00",
-          "source": "The Hacker News"
-        },
-        {
-          "title": "Okta Links ShinyHunters-Associated Vishing Group to New INCEPTION Data Leak Site",
-          "link": "https://thehackernews.com/2026/11/okta-links-shinyhunters-associated.html",
-          "summary": "A threat cluster previously assessed to be affiliated with the ShinyHunters extortion crew may have rebranded and continued operations under a new name called INCEPTION, according to Okta's Threat Intelligence team. The cluster, dubbed O-UNC-053, is characterized by the use of voice phishing (aka vi…",
-          "date": "2026-11-24T13:28:21+00:00",
-          "source": "The Hacker News"
-        },
-        {
-          "title": "Hackers Found a Way Around GitHub SHA Pinning. This Webinar Explains How to Close the Gap",
-          "link": "https://thehackernews.com/2026/11/hackers-found-way-around-github-sha.html",
-          "summary": "Pinning GitHub Actions to an exact version of their code, known as SHA pinning, has become the go-to defense against software supply chain attacks. Attackers have already found a way around it. In March 2026, the hackers who hijacked Trivy, a widely used open-source security scanner, planted malicio…",
-          "date": "2026-11-24T12:42:09+00:00",
           "source": "The Hacker News"
         }
       ]
@@ -1952,6 +1952,13 @@
       "url": "https://any.run/cybersecurity-blog/feed/",
       "articles": [
         {
+          "title": "Release Notes: Making Every SOC Investigation Count with ANY.RUN Teamspace and 1,590+ Threat Coverage Updates",
+          "link": "https://any.run/cybersecurity-blog/release-notes-november-2026/",
+          "summary": "Every security investigation generates valuable insights. But when analysts work across different shifts, incidents, and customer environments, how much of that knowledge actually benefits the entire team? November marks a major milestone with the launch of ANY.RUN Multi-Tenant Teamspace, enabling S…",
+          "date": "2026-12-02T08:59:46+00:00",
+          "source": "ANY.RUN Blog"
+        },
+        {
           "title": "Major Cyber Attacks in November 2026:  5 Threats That Put US Businesses at Financial and Operational Risk",
           "link": "https://any.run/cybersecurity-blog/major-cyber-attacks-november-2026/",
           "summary": "In November 2026, cybercriminals continued to exploit trusted business processes, legitimate software, and familiar online services to gain access to US organizations. From freight verification portals and fake browser updates to phishing kits and concealed malware, these threats expose detection ga…",
@@ -2012,13 +2019,6 @@
           "link": "https://any.run/cybersecurity-blog/threat-intelligence-nis2-compliance/",
           "summary": "Investing heavily in cybersecurity is a positive trend observed across the EU. Companies implement SIEM, EDR, threat intelligence and dedicated SOC teams. Everything seems to be in place, the budgets have been spent. But what does it take for security leaders to conclude that these investments are w…",
           "date": "2026-11-12T10:19:35+00:00",
-          "source": "ANY.RUN Blog"
-        },
-        {
-          "title": "American MSSP Company on Integrating Threat Intelligence to Scale Without Sacrificing Quality",
-          "link": "https://any.run/cybersecurity-blog/us-mssp-success-story/",
-          "summary": "After months of using ANY.RUN Interactive Sandbox, a US-based MSSP expanded its security stack with ANY.RUN Threat Intelligence. By bringing known malicious indicators directly into its SIEM, the team could reduce manual checks and focus deeper investigations on threats that required behavioral anal…",
-          "date": "2026-11-11T09:43:16+00:00",
           "source": "ANY.RUN Blog"
         }
       ]
