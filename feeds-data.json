@@ -1,10 +1,24 @@
 {
-  "generated_at": "2026-12-08T22:16:26.190185+00:00",
+  "generated_at": "2026-12-09T01:31:03.227936+00:00",
   "feeds": {
     "BleepingComputer": {
       "name": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/feed/",
       "articles": [
+        {
+          "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+          "link": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+          "summary": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [...]",
+          "date": "2026-12-08T22:56:57+00:00",
+          "source": "BleepingComputer"
+        },
+        {
+          "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+          "link": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+          "summary": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]",
+          "date": "2026-12-08T22:26:09+00:00",
+          "source": "BleepingComputer"
+        },
         {
           "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
           "link": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
@@ -95,20 +109,6 @@
           "summary": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]",
           "date": "2026-12-08T07:36:09+00:00",
           "source": "BleepingComputer"
-        },
-        {
-          "title": "AARP takes systems offline over AI-related security concerns",
-          "link": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
-          "summary": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]",
-          "date": "2026-12-08T01:25:53+00:00",
-          "source": "BleepingComputer"
-        },
-        {
-          "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
-          "link": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
-          "summary": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
-          "date": "2026-12-07T22:32:02+00:00",
-          "source": "BleepingComputer"
         }
       ]
     },
@@ -116,6 +116,13 @@
       "name": "Dark Reading",
       "url": "https://www.darkreading.com/rss.xml",
       "articles": [
+        {
+          "title": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
+          "link": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
+          "summary": "December's release included patches for two zero-days under active exploitation and a critical .Net flaw dubbed \"NemesIIS.\"",
+          "date": "2026-12-08T22:35:06+00:00",
+          "source": "Dark Reading"
+        },
         {
           "title": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
           "link": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
@@ -458,13 +465,6 @@
           "summary": "Ransomware isn't slowing down. A new framework gives security teams the edge to trace attackers back to their source.",
           "date": "2026-11-23T17:45:52+00:00",
           "source": "Dark Reading"
-        },
-        {
-          "title": "AI Agents Zip From Flaw Discovery to Root Access in 11 Minutes",
-          "link": "https://www.darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes",
-          "summary": "A China-nexus actor used the Cairn penetration testing tool in attacks against East Asian universities, exploiting a zero-day in a medical imaging app.",
-          "date": "2026-11-23T16:17:21+00:00",
-          "source": "Dark Reading"
         }
       ]
     },
@@ -472,6 +472,13 @@
       "name": "Krebs on Security",
       "url": "https://krebsonsecurity.com/feed/",
       "articles": [
+        {
+          "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+          "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+          "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from v…",
+          "date": "2026-12-09T00:42:14+00:00",
+          "source": "Krebs on Security"
+        },
         {
           "title": "Lawmakers Probe Data Security at ID Verification Firms",
           "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
@@ -533,13 +540,6 @@
           "link": "https://krebsonsecurity.com/2026/10/feds-suspect-ransom-negotiator-ran-shinyhunters-extortion-site/",
           "summary": "U.S. federal investigators pursuing the ShinyHunters hacking group that recently stole highly sensitive data from the FBI have identified executives at two different ransomware negotiation firms who maintained unusually close relations with the extortion group, KrebsOnSecurity has learned. Sources c…",
           "date": "2026-10-19T13:48:56+00:00",
-          "source": "Krebs on Security"
-        },
-        {
-          "title": "U.K. Sanctions Cryptomus for RU Money Laundering",
-          "link": "https://krebsonsecurity.com/2026/10/u-k-sanctions-cryptomus-for-ru-money-laundering/",
-          "summary": "The United Kingdom has issued economic sanctions against Cryptomus, a chameleonic cryptocurrency platform that experts say serves as a major conduit for payments related to ransomware, narcotics, darknet markets, fraud and cybercrime services that are helping Russia circumvent existing financial res…",
-          "date": "2026-10-14T14:22:49+00:00",
           "source": "Krebs on Security"
         }
       ]
@@ -1783,8 +1783,8 @@
         {
           "title": "Microsoft Patch Tuesday: December 2026, (Tue, Dec 8th)",
           "link": "https://isc.sans.edu/diary/rss/33588",
-          "summary": "Microsoft today published patches for 1,329 vulnerabilities. Two of these vulnerabilities are already being exploited, and two other vulnerabilities were already made public. 107 of the vulnerabilities are marked as critical. This continues the recent trend of large Patch Tuesday releases exceeding …",
-          "date": "2026-12-08T21:45:23+00:00",
+          "summary": "Microsoft today published patches for 1,329 vulnerabilities. Two of these vulnerabilities are already being exploited, and two others have already been made public. 107 of the vulnerabilities are marked as critical. This continues the recent trend of large Patch Tuesday releases exceeding 1,000 vuln…",
+          "date": "2026-12-08T22:19:54+00:00",
           "source": "SANS ISC"
         },
         {
@@ -1856,6 +1856,13 @@
       "name": "SANS Blog",
       "url": "https://www.sans.org/blog",
       "articles": [
+        {
+          "title": "Machines Everywhere, People at the Center: Four Conversations from Season 5 of the Cyber Leaders Podcast Blog Cybersecurity Leadership   8 Dec 2026     SANS Institute",
+          "link": "https://www.sans.org/blog/machines-everywhere-people-center-four-conversations-season-5-cyber-leaders-podcast",
+          "summary": "",
+          "date": "",
+          "source": "SANS Blog"
+        },
         {
           "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI Blog Artificial Intelligence   3 Dec 2026     Rich Greene",
           "link": "https://www.sans.org/blog/foundational-doesnt-mean-easy-security-questions-business-leaders-should-ask-about-ai",
@@ -1929,13 +1936,6 @@
         {
           "title": "The Readiness Gap: Most Organisations Don't Know What AI They're Running Blog Artificial Intelligence   23 Oct 2026     Silvano Sogus",
           "link": "https://www.sans.org/blog/readiness-gap-most-organisations-dont-know-what-ai-theyre-running",
-          "summary": "",
-          "date": "",
-          "source": "SANS Blog"
-        },
-        {
-          "title": "The EU AI Act Applies Beyond the AI You Buy Blog Artificial Intelligence   23 Oct 2026     Jan D'Herdt",
-          "link": "https://www.sans.org/blog/eu-ai-act-applies-beyond-ai-you-buy",
           "summary": "",
           "date": "",
           "source": "SANS Blog"
