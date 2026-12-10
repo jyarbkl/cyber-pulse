@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T01:22:03.202510+00:00",
+  "generated_at": "2026-12-10T06:00:17.404531+00:00",
   "feeds": {
     "BleepingComputer": {
       "name": "BleepingComputer",
@@ -549,6 +549,13 @@
       "url": "https://risky.biz/feeds/newsletters/",
       "articles": [
         {
+          "title": "Srsly Risky Biz: Kneecapping Its Own Crypto Research Won't Save the USA",
+          "link": "https://risky.biz/srsly-risky-biz-kneecapping-its-own-crypto-research-wont-save-the-usa/",
+          "summary": "AI will undermine cryptographic security, but America's knee-jerk reaction of locking down research is short-sighted and counter-productive. Late last week OpenAI and Anthropic jointly announced they'd \"separately found weaknesses in some of the cryptography that protects the internet\". This announc…",
+          "date": "2026-12-10T03:07:57+00:00",
+          "source": "Risky Biz Newsletters"
+        },
+        {
           "title": "Risky Bulletin: Cobalt Strike revokes all licenses after hack",
           "link": "https://risky.biz/risky-bulletin-cobalt-strike-revokes-all-licenses-after-hack/",
           "summary": "Enterprise software vendor Fortra has revoked all license keys for the Cobalt Strike red-teaming framework following a mysterious cybersecurity breach. Cobalt Strike's download servers have been offline since November 30, when the incident was first detected. In a status page , Fortra described the …",
@@ -889,13 +896,6 @@
           "link": "https://risky.biz/risky-bulletin-bgp-hijack-targets-virtualizor-to-deliver-malicious-updates/",
           "summary": "An unidentified threat actor has pulled off a successful BGP hijack that commandeered some of the IP address space and internet routing for software company Softacolous to deliver malicious updates for the Virtualizor web hosting management platform. The BGP hijack took place for almost 33 hours, fr…",
           "date": "2026-09-02T02:55:11+00:00",
-          "source": "Risky Biz Newsletters"
-        },
-        {
-          "title": "Risky Bulletin: Dutch intel services to get extensive new powers",
-          "link": "https://risky.biz/risky-bulletin-dutch-intel-services-to-get-extensive-new-powers/",
-          "summary": "The Dutch government has put forward a new bill that would greatly expand the surveillance powers of the country's two intelligence agencies. The new bill simplifies procedures to improve operational speed but also adds new requirements and capabilities. Officials cited the threat of war with Russia…",
-          "date": "2026-08-31T03:25:55+00:00",
           "source": "Risky Biz Newsletters"
         }
       ]
