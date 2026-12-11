@@ -1,10 +1,17 @@
 {
-  "generated_at": "2026-12-11T04:16:07.810557+00:00",
+  "generated_at": "2026-12-11T07:52:08.514572+00:00",
   "feeds": {
     "BleepingComputer": {
       "name": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/feed/",
       "articles": [
+        {
+          "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+          "link": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+          "summary": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]",
+          "date": "2026-12-11T07:04:46+00:00",
+          "source": "BleepingComputer"
+        },
         {
           "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
           "link": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
@@ -101,13 +108,6 @@
           "link": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
           "summary": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]",
           "date": "2026-12-10T07:35:31+00:00",
-          "source": "BleepingComputer"
-        },
-        {
-          "title": "HashiCorp confirms Terraform cloud breach, suspends services",
-          "link": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
-          "summary": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week. [...]",
-          "date": "2026-12-09T23:05:10+00:00",
           "source": "BleepingComputer"
         }
       ]
@@ -981,6 +981,34 @@
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "articles": [
         {
+          "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+          "link": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+          "summary": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yesterday. Some functions of the spyware, including message theft, were designed to su…",
+          "date": "2026-12-11T07:19:57+00:00",
+          "source": "The Hacker News"
+        },
+        {
+          "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+          "link": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+          "summary": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure development lifecycle by …",
+          "date": "2026-12-11T07:06:30+00:00",
+          "source": "The Hacker News"
+        },
+        {
+          "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+          "link": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+          "summary": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week. The kit, which the company calls WalletLink, runs inside the browser on a victim's Windows computer and changes th…",
+          "date": "2026-12-11T06:35:13+00:00",
+          "source": "The Hacker News"
+        },
+        {
+          "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+          "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+          "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equi…",
+          "date": "2026-12-11T05:03:54+00:00",
+          "source": "The Hacker News"
+        },
+        {
           "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
           "link": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
           "summary": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface. \"An improper authent…",
@@ -1300,34 +1328,6 @@
           "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
           "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVS…",
           "date": "2026-12-05T11:04:59+00:00",
-          "source": "The Hacker News"
-        },
-        {
-          "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-          "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-          "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed UltraMob, was available on th…",
-          "date": "2026-12-05T05:55:22+00:00",
-          "source": "The Hacker News"
-        },
-        {
-          "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-          "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-          "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7,…",
-          "date": "2026-12-05T05:51:09+00:00",
-          "source": "The Hacker News"
-        },
-        {
-          "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-          "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-          "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according to a detailed technic…",
-          "date": "2026-12-04T16:16:11+00:00",
-          "source": "The Hacker News"
-        },
-        {
-          "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-          "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-          "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed. Operation ShadowCloud is the moniker assigned to …",
-          "date": "2026-12-04T12:02:04+00:00",
           "source": "The Hacker News"
         }
       ]
