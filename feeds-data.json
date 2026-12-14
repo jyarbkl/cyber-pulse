@@ -1,10 +1,17 @@
 {
-  "generated_at": "2026-12-13T06:09:47.581556+00:00",
+  "generated_at": "2026-12-14T02:23:04.028539+00:00",
   "feeds": {
     "BleepingComputer": {
       "name": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/feed/",
       "articles": [
+        {
+          "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+          "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+          "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
+          "date": "2026-12-13T15:26:13+00:00",
+          "source": "BleepingComputer"
+        },
         {
           "title": "EVE Online data breach exposes players' real-world identities",
           "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
@@ -102,13 +109,6 @@
           "summary": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]",
           "date": "2026-12-11T07:04:46+00:00",
           "source": "BleepingComputer"
-        },
-        {
-          "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
-          "link": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
-          "summary": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]",
-          "date": "2026-12-10T23:15:51+00:00",
-          "source": "BleepingComputer"
         }
       ]
     },
@@ -133,7 +133,7 @@
         {
           "title": "GitHub Tightens Security For Development Workflows, But Threats Persist",
           "link": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
-          "summary": "Last week, GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts.",
+          "summary": "GitHub closes one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.",
           "date": "2026-12-11T18:24:17+00:00",
           "source": "Dark Reading"
         },
@@ -287,7 +287,7 @@
         {
           "title": "A Security Skeptic's Guide to Frontier Model Speculation",
           "link": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
-          "summary": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models: More issues will surface, but don't panic.",
+          "summary": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models. More issues will surface, but don't panic.",
           "date": "2026-12-04T18:15:04+00:00",
           "source": "Dark Reading"
         },
@@ -390,9 +390,9 @@
           "source": "Dark Reading"
         },
         {
-          "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
+          "title": "ArtexPot Looks to Turn Tables on AI Pen-Testing Tool",
           "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
-          "summary": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
+          "summary": "Researchers have developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
           "date": "2026-12-01T21:09:18+00:00",
           "source": "Dark Reading"
         },
@@ -548,6 +548,13 @@
       "name": "Risky Biz Newsletters",
       "url": "https://risky.biz/feeds/newsletters/",
       "articles": [
+        {
+          "title": "Risky Bulletin: Dutch ISP replaces 11,000 modems after hacker attack",
+          "link": "https://risky.biz/risky-bulletin-dutch-isp-replaces-11-000-modems-after-hacker-attack/",
+          "summary": "Dutch ISP Vodafone Ziggo has replaced more than 11,000 modems this summer after a mysterious cyberattack bricked their firmware. The incident took place in late August and impacted the company's business customers, such as schools, municipalities, and private companies. The outage lasted for almost …",
+          "date": "2026-12-14T00:24:39+00:00",
+          "source": "Risky Biz Newsletters"
+        },
         {
           "title": "Risky Bulletin: Three bugs bring the IIS cyberpocalypse",
           "link": "https://risky.biz/risky-bulletin-three-bugs-bring-the-iis-cyberpocalypse/",
@@ -890,13 +897,6 @@
           "summary": "The Russian government has instructed data center operators to deploy protections against drone strikes and other physical threats as part of a national effort to boost defenses at critical infrastructure organizations. Companies that fail to follow the Kremlin's instructions risk having their opera…",
           "date": "2026-09-04T03:02:13+00:00",
           "source": "Risky Biz Newsletters"
-        },
-        {
-          "title": "Srsly Risky Biz: China's Private Sector Botnets Are Worth Disrupting",
-          "link": "https://risky.biz/srsly-risky-biz-chinas-private-sector-botnets-are-worth-disrupting/",
-          "summary": "This week, the US Department of Justice (DoJ) announced it had disrupted two Chinese cyberespionage systems. The government has disrupted several Chinese botnets in recent years, but Beijing won't be giving up anytime soon. The botnets are simply too useful. The disrupted systems were known as QScan…",
-          "date": "2026-09-03T04:29:49+00:00",
-          "source": "Risky Biz Newsletters"
         }
       ]
     },
@@ -980,6 +980,13 @@
       "name": "The Hacker News",
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "articles": [
+        {
+          "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+          "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+          "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBa…",
+          "date": "2026-12-13T06:14:43+00:00",
+          "source": "The Hacker News"
+        },
         {
           "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
           "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
@@ -1321,13 +1328,6 @@
           "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
           "summary": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's security news. What's worth paying atten…",
           "date": "2026-12-07T16:12:42+00:00",
-          "source": "The Hacker News"
-        },
-        {
-          "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
-          "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
-          "summary": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move low and slow, or distribute activity across alerts th…",
-          "date": "2026-12-07T13:44:30+00:00",
           "source": "The Hacker News"
         }
       ]
@@ -1781,6 +1781,20 @@
       "url": "https://isc.sans.edu/rssfeed.xml",
       "articles": [
         {
+          "title": "ISC Stormcast For Monday, December 14th, 2026 https://isc.sans.edu/podcastdetail/10216, (Mon, Dec 14th)",
+          "link": "https://isc.sans.edu/diary/rss/33620",
+          "summary": "",
+          "date": "2026-12-14T02:00:02+00:00",
+          "source": "SANS ISC"
+        },
+        {
+          "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
+          "link": "https://isc.sans.edu/diary/rss/33618",
+          "summary": "ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human intervention. The central defensive question is how to observe and disrupt these adaptive sequences before they reach production…",
+          "date": "2026-12-13T15:02:32+00:00",
+          "source": "SANS ISC"
+        },
+        {
           "title": "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th)",
           "link": "https://isc.sans.edu/diary/rss/33616",
           "summary": "We decided to move the Infocon back to \"Green\". As always, we use the Infocon to alert to changes and to draw attention to issues requiring immediate action. At this point, \"NemesIIS\", \"IIS2Bleed,\" and related issues have reached \"steady state\". We will keep monitoring and may move back to \"Yellow\" …",
@@ -1834,20 +1848,6 @@
           "link": "https://isc.sans.edu/diary/rss/33592",
           "summary": "EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW.",
           "date": "2026-12-09T18:20:17+00:00",
-          "source": "SANS ISC"
-        },
-        {
-          "title": "Threat Hunting With Cloudflare's GraphQL Analytics API, (Wed, Dec 9th)",
-          "link": "https://isc.sans.edu/diary/rss/33594",
-          "summary": "How can you know if you are being targeted with attacks like NemesIIS if you have a CloudFlare Web Application Firewall (WAF)?",
-          "date": "2026-12-09T18:12:08+00:00",
-          "source": "SANS ISC"
-        },
-        {
-          "title": "ISC Stormcast For Wednesday, December 9th, 2026 https://isc.sans.edu/podcastdetail/10210, (Wed, Dec 9th)",
-          "link": "https://isc.sans.edu/diary/rss/33590",
-          "summary": "",
-          "date": "2026-12-09T02:00:02+00:00",
           "source": "SANS ISC"
         }
       ]
