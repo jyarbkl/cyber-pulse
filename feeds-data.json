@@ -1,10 +1,38 @@
 {
-  "generated_at": "2026-12-16T20:12:20.201291+00:00",
+  "generated_at": "2026-12-16T22:50:04.239703+00:00",
   "feeds": {
     "BleepingComputer": {
       "name": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/feed/",
       "articles": [
+        {
+          "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+          "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+          "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+          "date": "2026-12-16T22:32:21+00:00",
+          "source": "BleepingComputer"
+        },
+        {
+          "title": "Hostelworld data breach exposes guest bookings, contact details",
+          "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+          "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+          "date": "2026-12-16T21:37:40+00:00",
+          "source": "BleepingComputer"
+        },
+        {
+          "title": "Resy dining reservation service taken offline after security incident",
+          "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+          "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
+          "date": "2026-12-16T20:46:03+00:00",
+          "source": "BleepingComputer"
+        },
+        {
+          "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+          "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+          "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
+          "date": "2026-12-16T20:42:34+00:00",
+          "source": "BleepingComputer"
+        },
         {
           "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
           "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
@@ -81,34 +109,6 @@
           "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
           "date": "2026-12-15T20:53:52+00:00",
           "source": "BleepingComputer"
-        },
-        {
-          "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-          "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-          "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
-          "date": "2026-12-15T20:00:03+00:00",
-          "source": "BleepingComputer"
-        },
-        {
-          "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-          "link": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
-          "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
-          "date": "2026-12-15T16:18:25+00:00",
-          "source": "BleepingComputer"
-        },
-        {
-          "title": "Trend Micro discloses data breach after NemesIIS attacks",
-          "link": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-          "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
-          "date": "2026-12-15T16:00:30+00:00",
-          "source": "BleepingComputer"
-        },
-        {
-          "title": "Cloud security: Credentials can be rotated, but trust can't",
-          "link": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
-          "summary": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organizations can investigate, restrict, and revoke federated trust relationships. [.…",
-          "date": "2026-12-15T15:01:11+00:00",
-          "source": "BleepingComputer"
         }
       ]
     },
@@ -116,6 +116,20 @@
       "name": "Dark Reading",
       "url": "https://www.darkreading.com/rss.xml",
       "articles": [
+        {
+          "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+          "link": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
+          "summary": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
+          "date": "2026-12-16T22:23:17+00:00",
+          "source": "Dark Reading"
+        },
+        {
+          "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
+          "link": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
+          "summary": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.",
+          "date": "2026-12-16T20:38:20+00:00",
+          "source": "Dark Reading"
+        },
         {
           "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
           "link": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
@@ -147,7 +161,7 @@
         {
           "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
           "link": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
-          "summary": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration roadmap to accelerate work on identity, digital signatures, and public/private keys.",
+          "summary": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration road map to accelerate work on identity, digital signatures, and public/private keys.",
           "date": "2026-12-15T22:23:42+00:00",
           "source": "Dark Reading"
         },
@@ -450,20 +464,6 @@
           "link": "https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands",
           "summary": "A prompt-injection vulnerability in the AI penetration testing tool enables the execution of shell commands through malicious instructions on a website.",
           "date": "2026-12-02T14:46:10+00:00",
-          "source": "Dark Reading"
-        },
-        {
-          "title": "API Security Weaknesses Trigger Massive Welfare Fraud in South Africa",
-          "link": "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa",
-          "summary": "Fraudsters used an insecure application process to claim nearly half of all accounts for young adults on one Social Security program.",
-          "date": "2026-12-02T07:00:00+00:00",
-          "source": "Dark Reading"
-        },
-        {
-          "title": "Canada Spots AI Threats to Government Networks",
-          "link": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
-          "summary": "Officials plan precautionary website shutdowns as AI-enabled attacks targeting government systems surface in Canada and other countries.",
-          "date": "2026-12-01T21:33:10+00:00",
           "source": "Dark Reading"
         }
       ]
@@ -1337,6 +1337,13 @@
       "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
       "articles": [
         {
+          "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+          "summary": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2022-32793 …",
+          "date": "2026-12-16T12:00:00+00:00",
+          "source": "CISA Advisories"
+        },
+        {
           "title": "Siemens Polarion",
           "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
           "summary": "View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version. The following versions …",
@@ -1491,13 +1498,6 @@
           "source": "CISA Advisories"
         },
         {
-          "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
-          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
-          "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to cause a denial-of-service condition. The following versions of Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition are affected: AWS Injector (Kinesis / DynamoDB) >=4.0.17|<=4.0…",
-          "date": "2026-12-10T12:00:00+00:00",
-          "source": "CISA Advisories"
-        },
-        {
           "title": "Systerel S2OPC",
           "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
           "summary": "View CSAF Summary Successful exploitation of this vulnerability may allow an attacker to forge a discovery entry. The following versions of Systerel S2OPC are affected: S2OPC >=1.0.0|<1.7.4 (CVE-2026-142466) CVSS Vendor Equipment v3 6.5 Systerel S2OPC 1 Vulnerability Missing Authentication for Criti…",
@@ -1629,6 +1629,13 @@
       "url": "https://www.blackhillsinfosec.com/blog/feed/",
       "articles": [
         {
+          "title": "An In Threat Hunting: How to Use AI Before AI Uses You",
+          "link": "https://www.blackhillsinfosec.com/ai-in-threat-hunting/",
+          "summary": "Before we dive in, let's clarify a common point of confusion: What's the difference between machine learning and artificial intelligence? In short, machine learning is a system's ability to learn from data, while artificial intelligence refers to a system's ability to exhibit human-like intelligence…",
+          "date": "2026-12-16T20:58:16+00:00",
+          "source": "Black Hills InfoSec"
+        },
+        {
           "title": "AI-Assisted Bug Hunting: How LLMs Help Make Zero-Days Rain",
           "link": "https://www.blackhillsinfosec.com/ai-assisted-bug-hunting/",
           "summary": "",
@@ -1689,13 +1696,6 @@
           "link": "https://www.blackhillsinfosec.com/forensic-data/",
           "summary": "While “digital forensics” and “incident response” often appear together (as in the acronym “DFIR”), they represent two distinct disciplines.",
           "date": "2026-09-23T19:57:16+00:00",
-          "source": "Black Hills InfoSec"
-        },
-        {
-          "title": "Threat Hunting on the Endpoint: Hunting Adversaries Where They Live",
-          "link": "https://www.blackhillsinfosec.com/threat-hunting-endpoint/",
-          "summary": "Here’s the deal: when adversaries compromise your environment, they don’t float around in abstract network flows. They execute on actual systems. They touch files, spawn processes, and mess with registries.",
-          "date": "2026-09-16T17:30:07+00:00",
           "source": "Black Hills InfoSec"
         }
       ]
