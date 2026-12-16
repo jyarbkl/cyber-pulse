@@ -1,10 +1,17 @@
 {
-  "generated_at": "2026-12-16T04:58:38.796533+00:00",
+  "generated_at": "2026-12-16T07:34:29.421231+00:00",
   "feeds": {
     "BleepingComputer": {
       "name": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/feed/",
       "articles": [
+        {
+          "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+          "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+          "summary": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
+          "date": "2026-12-16T07:19:18+00:00",
+          "source": "BleepingComputer"
+        },
         {
           "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
           "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
@@ -21,7 +28,7 @@
         },
         {
           "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-          "link": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+          "link": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
           "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
           "date": "2026-12-15T16:18:25+00:00",
           "source": "BleepingComputer"
@@ -101,13 +108,6 @@
           "link": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
           "summary": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency. [...]",
           "date": "2026-12-14T16:36:17+00:00",
-          "source": "BleepingComputer"
-        },
-        {
-          "title": "Backup is now a security control: Building the 2027 MSP stack",
-          "link": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
-          "summary": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention, detection, and recovery can improve client resilience in 2027. [...]",
-          "date": "2026-12-14T15:01:11+00:00",
           "source": "BleepingComputer"
         }
       ]
@@ -549,6 +549,13 @@
       "url": "https://risky.biz/feeds/newsletters/",
       "articles": [
         {
+          "title": "Risky Bulletin: EU and UK issue fresh cyber sanctions",
+          "link": "https://risky.biz/risky-bulletin-eu-and-uk-issue-fresh-cyber-sanctions/",
+          "summary": "The EU and the UK on Monday both imposed separate sanctions on Iranian and Russian hackers, respectively, for cyberattacks that resulted in pretty serious consequences this year. The UK sanctioned FSB Center 16 , a notorious cyberintelligence arm of the Russian Federal Security Service. UK officials…",
+          "date": "2026-12-16T05:27:24+00:00",
+          "source": "Risky Biz Newsletters"
+        },
+        {
           "title": "Risky Bulletin: Dutch ISP replaces 11,000 modems after hacker attack",
           "link": "https://risky.biz/risky-bulletin-dutch-isp-replaces-11-000-modems-after-hacker-attack/",
           "summary": "Dutch ISP Vodafone Ziggo has replaced more than 11,000 modems this summer after a mysterious cyberattack bricked their firmware. The incident took place in late August and impacted the company's business customers, such as schools, municipalities, and private companies. The outage lasted for almost …",
@@ -890,13 +897,6 @@
           "summary": "Hackers have stolen more than €35 million from French notaries in a massive campaign over the past four years. The attackers breached companies via phishing, took over their networks, and slowly and silently modified transaction details to hijack wired payments. According to French newspaper Le Mond…",
           "date": "2026-09-07T03:42:20+00:00",
           "source": "Risky Biz Newsletters"
-        },
-        {
-          "title": "Risky Bulletin: Russia tells data centers to deploy drone defenses",
-          "link": "https://risky.biz/risky-bulletin-russia-tells-data-centers-to-deploy-drone-defenses/",
-          "summary": "The Russian government has instructed data center operators to deploy protections against drone strikes and other physical threats as part of a national effort to boost defenses at critical infrastructure organizations. Companies that fail to follow the Kremlin's instructions risk having their opera…",
-          "date": "2026-09-04T03:02:13+00:00",
-          "source": "Risky Biz Newsletters"
         }
       ]
     },
@@ -980,6 +980,20 @@
       "name": "The Hacker News",
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "articles": [
+        {
+          "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+          "link": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+          "summary": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that discovered it, calls it \"Ora…",
+          "date": "2026-12-16T06:26:32+00:00",
+          "source": "The Hacker News"
+        },
+        {
+          "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+          "link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+          "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-202…",
+          "date": "2026-12-16T05:46:48+00:00",
+          "source": "The Hacker News"
+        },
         {
           "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
           "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
@@ -1314,20 +1328,6 @@
           "link": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
           "summary": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday. glibc ships with major Linux distributions, and fixed packages are already out for Ubuntu and Debi…",
           "date": "2026-12-09T14:54:01+00:00",
-          "source": "The Hacker News"
-        },
-        {
-          "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
-          "link": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
-          "summary": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas, and manufacturing sites at scale. The malware has …",
-          "date": "2026-12-09T14:27:04+00:00",
-          "source": "The Hacker News"
-        },
-        {
-          "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
-          "link": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
-          "summary": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday. The escape worked in gVisor's default configur…",
-          "date": "2026-12-09T12:40:00+00:00",
           "source": "The Hacker News"
         }
       ]
