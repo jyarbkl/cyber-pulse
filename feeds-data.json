@@ -1,10 +1,24 @@
 {
-  "generated_at": "2026-12-17T17:08:44.139417+00:00",
+  "generated_at": "2026-12-17T20:10:21.789169+00:00",
   "feeds": {
     "BleepingComputer": {
       "name": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/feed/",
       "articles": [
+        {
+          "title": "Redis suffers security breach exposing customer database backups",
+          "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+          "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+          "date": "2026-12-17T19:24:00+00:00",
+          "source": "BleepingComputer"
+        },
+        {
+          "title": "Germany sends Android device alerts to Keenadu malware victims",
+          "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+          "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
+          "date": "2026-12-17T17:32:37+00:00",
+          "source": "BleepingComputer"
+        },
         {
           "title": "PHP fixes two critical RCE flaws in Apache mod_php",
           "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
@@ -94,20 +108,6 @@
           "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
           "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
           "date": "2026-12-16T20:42:34+00:00",
-          "source": "BleepingComputer"
-        },
-        {
-          "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-          "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-          "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
-          "date": "2026-12-16T19:04:36+00:00",
-          "source": "BleepingComputer"
-        },
-        {
-          "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-          "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-          "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
-          "date": "2026-12-16T18:15:05+00:00",
           "source": "BleepingComputer"
         }
       ]
@@ -905,6 +905,13 @@
       "url": "https://www.securityweek.com/feed/",
       "articles": [
         {
+          "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
+          "link": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
+          "summary": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws. The post PHP Security Updates Resolve Critical Code Execution Vulnerabilities appeared first on SecurityWeek .",
+          "date": "2026-12-17T18:35:51+00:00",
+          "source": "SecurityWeek"
+        },
+        {
           "title": "Redis Development Systems Hacked, Customer Data Exposed",
           "link": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
           "summary": "A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories. The post Redis Development Systems Hacked, Customer Data Exposed appeared first on SecurityWeek .",
@@ -966,13 +973,6 @@
           "summary": "The data security company has raised $2.4 billion this year and plans to accelerate its expansion in AI agent security. The post $1 Billion Funding Round Lifts Cyera Valuation to $20 Billion appeared first on SecurityWeek .",
           "date": "2026-12-16T13:00:23+00:00",
           "source": "SecurityWeek"
-        },
-        {
-          "title": "Trend Micro Hacked via NemesIIS Vulnerability",
-          "link": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
-          "summary": "Attackers exploited NemesIIS on one of Trend Micro’s IIS servers to steal partner portal usernames, passwords and contact details. The post Trend Micro Hacked via NemesIIS Vulnerability appeared first on SecurityWeek .",
-          "date": "2026-12-16T12:30:20+00:00",
-          "source": "SecurityWeek"
         }
       ]
     },
@@ -980,6 +980,13 @@
       "name": "The Hacker News",
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "articles": [
+        {
+          "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+          "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+          "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What's interesting this …",
+          "date": "2026-12-17T18:55:47+00:00",
+          "source": "The Hacker News"
+        },
         {
           "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
           "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
@@ -1321,13 +1328,6 @@
           "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
           "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's beha…",
           "date": "2026-12-12T09:44:28+00:00",
-          "source": "The Hacker News"
-        },
-        {
-          "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-          "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
-          "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. The vulnerability in question is CVE-2026-140097 …",
-          "date": "2026-12-11T16:41:37+00:00",
           "source": "The Hacker News"
         }
       ]
