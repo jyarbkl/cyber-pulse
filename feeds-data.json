@@ -1,10 +1,24 @@
 {
-  "generated_at": "2026-12-18T16:40:10.229337+00:00",
+  "generated_at": "2026-12-18T20:14:40.210107+00:00",
   "feeds": {
     "BleepingComputer": {
       "name": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/feed/",
       "articles": [
+        {
+          "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+          "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+          "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
+          "date": "2026-12-18T20:12:09+00:00",
+          "source": "BleepingComputer"
+        },
+        {
+          "title": "Side-channel attack could leak 1Password vault data to any site",
+          "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+          "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
+          "date": "2026-12-18T19:54:51+00:00",
+          "source": "BleepingComputer"
+        },
         {
           "title": "Chatbots Are Your Frontline and Your Biggest Risk",
           "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
@@ -95,20 +109,6 @@
           "summary": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]",
           "date": "2026-12-17T13:24:48+00:00",
           "source": "BleepingComputer"
-        },
-        {
-          "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
-          "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
-          "summary": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
-          "date": "2026-12-17T12:21:42+00:00",
-          "source": "BleepingComputer"
-        },
-        {
-          "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-          "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
-          "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
-          "date": "2026-12-17T11:19:46+00:00",
-          "source": "BleepingComputer"
         }
       ]
     },
@@ -116,6 +116,13 @@
       "name": "Dark Reading",
       "url": "https://www.darkreading.com/rss.xml",
       "articles": [
+        {
+          "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+          "link": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+          "summary": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog.",
+          "date": "2026-12-18T18:38:26+00:00",
+          "source": "Dark Reading"
+        },
         {
           "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
           "link": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
@@ -132,7 +139,7 @@
         },
         {
           "title": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
-          "link": "https://www.darkreading.com/cyberattacks-data-breaches//lg-probe-south-korea-industrial-cyber-defenses-korean",
+          "link": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean",
           "summary": "한국의 LG 계열사를 겨냥한 세 건의 사이버 공격이 발생해 15개 배터리 공장이 가동을 중단했으며, 이에 따라 정부와 수사 당국이 수사에 착수했다.",
           "date": "2026-12-17T22:55:02+00:00",
           "source": "Dark Reading"
@@ -457,13 +464,6 @@
           "link": "https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks",
           "summary": "A new study found tens of thousands of consumer devices on OT and healthcare networks, creating potential entry points for attackers.",
           "date": "2026-12-03T22:27:31+00:00",
-          "source": "Dark Reading"
-        },
-        {
-          "title": "AWS Announces New Continuum Capabilities to Boost AI Security",
-          "link": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
-          "summary": "At AWS Re:Invent, Amazon Web Services unveiled security features previously available only to organizations in Glasswing or Daybreak, making them accessible to enterprises.",
-          "date": "2026-12-03T21:47:22+00:00",
           "source": "Dark Reading"
         }
       ]
@@ -981,6 +981,20 @@
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "articles": [
         {
+          "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+          "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+          "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps…",
+          "date": "2026-12-18T17:45:31+00:00",
+          "source": "The Hacker News"
+        },
+        {
+          "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+          "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+          "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below - CV…",
+          "date": "2026-12-18T17:44:35+00:00",
+          "source": "The Hacker News"
+        },
+        {
           "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
           "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
           "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an open-source AI gateway t…",
@@ -1315,20 +1329,6 @@
           "summary": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user’s computer. Some hardware wallets had be…",
           "date": "2026-12-14T15:37:39+00:00",
           "source": "The Hacker News"
-        },
-        {
-          "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
-          "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
-          "summary": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today. The company confirms it worked with In…",
-          "date": "2026-12-14T13:16:33+00:00",
-          "source": "The Hacker News"
-        },
-        {
-          "title": "Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
-          "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
-          "summary": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\" is a Python package that allows AI assistants to directly interact with Zotero, …",
-          "date": "2026-12-14T13:16:08+00:00",
-          "source": "The Hacker News"
         }
       ]
     },
@@ -1553,6 +1553,20 @@
       "url": "https://www.microsoft.com/en-us/security/blog/feed/",
       "articles": [
         {
+          "title": "Accelerating the transition to stronger cryptography",
+          "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+          "summary": "The move to post-quantum cryptography will be one of the most consequential security transitions our industry has faced. The post Accelerating the transition to stronger cryptography appeared first on Microsoft Security Blog .",
+          "date": "2026-12-18T17:00:00+00:00",
+          "source": "Microsoft Security Blog"
+        },
+        {
+          "title": "MDASH helps teams strengthen cryptography in source code",
+          "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
+          "summary": "New cryptographic detection in MDASH helps teams strengthen cryptography in source code, understand the security impact, and plan the transition to post-quantum cryptography. The post MDASH helps teams strengthen cryptography in source code appeared first on Microsoft Security Blog .",
+          "date": "2026-12-18T17:00:00+00:00",
+          "source": "Microsoft Security Blog"
+        },
+        {
           "title": "How Project Hyenas found a missing reference in ksmbd",
           "link": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
           "summary": "Microsoft researchers used Project Hyenas to identify and validate a use-after-free vulnerability in the Linux kernel's SMB server. The post How Project Hyenas found a missing reference in ksmbd appeared first on Microsoft Security Blog .",
@@ -1606,20 +1620,6 @@
           "link": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
           "summary": "Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data. The post ClickFix campaign targets crypto users with AI coding agent appeared first on Microsoft Security Blog…",
           "date": "2026-12-08T19:31:32+00:00",
-          "source": "Microsoft Security Blog"
-        },
-        {
-          "title": "What’s new in Microsoft Security: December 2026",
-          "link": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
-          "summary": "This month’s In the Loop focuses on their practical implications for security, endpoint, and identity teams. The post What’s new in Microsoft Security: December 2026 appeared first on Microsoft Security Blog .",
-          "date": "2026-12-03T17:00:00+00:00",
-          "source": "Microsoft Security Blog"
-        },
-        {
-          "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
-          "link": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
-          "summary": "Microsoft investigates tampered Q-Dir and DesktopOK installers that deployed Python-based backdoors, enabling persistent remote access to Windows devices. The post Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor appeared first on Microsoft Security Blog .",
-          "date": "2026-12-03T02:34:26+00:00",
           "source": "Microsoft Security Blog"
         }
       ]
@@ -1705,6 +1705,13 @@
       "url": "https://projectzero.google/feed.xml",
       "articles": [
         {
+          "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
+          "link": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
+          "summary": "The recent Linux kernel TCP race condition CVE-2026-98432 can be triggered through concurrent processing of incoming packets associated with a single TCP connection. The main publicly-discussed approach to trigger such concurrent processing is Multipath TCP. This post describes an alternate way to c…",
+          "date": "",
+          "source": "Google Project Zero"
+        },
+        {
           "title": "Testing ubiquitous binary formats, Part 1: zlib(s)",
           "link": "https://projectzero.google/2026/12/ubiquitous-binary-zlib.html",
           "summary": "Some of the most ubiquitous attack surfaces are in complex low-level binary parsers - like compression libraries and media decoders - that are tedious to manually audit and test. Over the past few years, I have spent a lot of time manually auditing and using LLMs to audit these codebases. With both …",
@@ -1764,13 +1771,6 @@
           "title": "On the Effectiveness of Mutational Grammar Fuzzing",
           "link": "https://projectzero.google/2026/03/mutational-grammar-fuzzing.html",
           "summary": "Mutational grammar fuzzing is a fuzzing technique in which the fuzzer uses a predefined grammar that describes the structure of the samples. When a sample gets mutated, the mutations happen in such a way that any resulting samples still adhere to the grammar rules, thus the structure of the samples …",
-          "date": "",
-          "source": "Google Project Zero"
-        },
-        {
-          "title": "A Deep Dive into the GetProcessHandleFromHwnd API",
-          "link": "https://projectzero.google/2026/02/gphfh-deep-dive.html",
-          "summary": "In my previous blog post I mentioned the GetProcessHandleFromHwnd API. This was an API I didn’t know existed until I found a publicly disclosed UAC bypass using the Quick Assist UI Access application. This API looked interesting so I thought I should take a closer look. I typically start by reading …",
           "date": "",
           "source": "Google Project Zero"
         }
