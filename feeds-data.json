@@ -1,10 +1,17 @@
 {
-  "generated_at": "2026-12-19T19:26:33.213489+00:00",
+  "generated_at": "2026-12-20T16:00:45.418294+00:00",
   "feeds": {
     "BleepingComputer": {
       "name": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/feed/",
       "articles": [
+        {
+          "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+          "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+          "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+          "date": "2026-12-20T15:26:44+00:00",
+          "source": "BleepingComputer"
+        },
         {
           "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
           "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
@@ -15,7 +22,7 @@
         {
           "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
           "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-          "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+          "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
           "date": "2026-12-19T15:17:34+00:00",
           "source": "BleepingComputer"
         },
@@ -101,13 +108,6 @@
           "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
           "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
           "date": "2026-12-17T17:32:37+00:00",
-          "source": "BleepingComputer"
-        },
-        {
-          "title": "PHP fixes two critical RCE flaws in Apache mod_php",
-          "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-          "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
-          "date": "2026-12-17T16:38:25+00:00",
           "source": "BleepingComputer"
         }
       ]
@@ -905,6 +905,13 @@
       "url": "https://www.securityweek.com/feed/",
       "articles": [
         {
+          "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+          "link": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+          "summary": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm appeared first on SecurityWeek .",
+          "date": "2026-12-20T11:00:00+00:00",
+          "source": "SecurityWeek"
+        },
+        {
           "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
           "link": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
           "summary": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on SecurityWeek .",
@@ -965,13 +972,6 @@
           "link": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
           "summary": "Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files. The post Barracuda Warns of Third Exploited ESG Vulnerability Since November appeared first on SecurityWeek .",
           "date": "2026-12-18T09:12:30+00:00",
-          "source": "SecurityWeek"
-        },
-        {
-          "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
-          "link": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
-          "summary": "An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system. The post SonicWall Fixes SMA 1000 Flaw After Suspected Attacks appeared first on SecurityWeek .",
-          "date": "2026-12-18T09:06:31+00:00",
           "source": "SecurityWeek"
         }
       ]
