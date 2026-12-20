@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T16:00:45.418294+00:00",
+  "generated_at": "2026-12-20T19:42:21.893064+00:00",
   "feeds": {
     "BleepingComputer": {
       "name": "BleepingComputer",
@@ -121,6 +121,13 @@
           "link": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
           "summary": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
           "date": "2026-12-18T21:36:22+00:00",
+          "source": "Dark Reading"
+        },
+        {
+          "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
+          "link": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
+          "summary": "Recent warnings about cryptographic weaknesses have security leaders accelerating their post-quantum cryptography migration plans, but moving faster without breaking things is hard.",
+          "date": "2026-12-18T20:11:56+00:00",
           "source": "Dark Reading"
         },
         {
@@ -457,13 +464,6 @@
           "link": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
           "summary": "US government agencies and tech companies urge organizations to accelerate adoption of post-quantum cryptography (PQC) as frontier models reveal new weaknesses in current standards.",
           "date": "2026-12-04T14:14:58+00:00",
-          "source": "Dark Reading"
-        },
-        {
-          "title": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
-          "link": "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought",
-          "summary": "Recent attacks on water and sewer systems are putting pressure on government officials to act, but desperately needed expertise and funding are likely to be slow to arrive.",
-          "date": "2026-12-03T22:51:31+00:00",
           "source": "Dark Reading"
         }
       ]
