@@ -1,10 +1,17 @@
 {
-  "generated_at": "2026-12-21T20:08:14.193805+00:00",
+  "generated_at": "2026-12-21T22:47:36.796048+00:00",
   "feeds": {
     "BleepingComputer": {
       "name": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/feed/",
       "articles": [
+        {
+          "title": "OpenAI pauses EIM1 model after AI agents go off-task, plan wedding",
+          "link": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+          "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
+          "date": "2026-12-21T21:02:55+00:00",
+          "source": "BleepingComputer"
+        },
         {
           "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
           "link": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
@@ -102,13 +109,6 @@
           "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
           "date": "2026-12-18T19:54:51+00:00",
           "source": "BleepingComputer"
-        },
-        {
-          "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-          "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-          "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot behavior. [...]",
-          "date": "2026-12-18T15:00:10+00:00",
-          "source": "BleepingComputer"
         }
       ]
     },
@@ -116,6 +116,20 @@
       "name": "Dark Reading",
       "url": "https://www.darkreading.com/rss.xml",
       "articles": [
+        {
+          "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
+          "link": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+          "summary": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
+          "date": "2026-12-21T21:48:37+00:00",
+          "source": "Dark Reading"
+        },
+        {
+          "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
+          "link": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
+          "summary": "The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.",
+          "date": "2026-12-21T19:31:58+00:00",
+          "source": "Dark Reading"
+        },
         {
           "title": "How SelectQuote Turned Compliance Into Better Access Control",
           "link": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
@@ -450,20 +464,6 @@
           "link": "https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk",
           "summary": "Most of today's access reviews focus on compliance rather than effectiveness. This is what you should do instead.",
           "date": "2026-12-07T18:20:28+00:00",
-          "source": "Dark Reading"
-        },
-        {
-          "title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
-          "link": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
-          "summary": "An unpatched vulnerability in on-premises versions of Exchange Server SE allows unauthenticated attackers to hijack users' Outlook Web Access sessions.",
-          "date": "2026-12-07T15:55:18+00:00",
-          "source": "Dark Reading"
-        },
-        {
-          "title": "Millions of PLCs at Risk From 40 New CODESYS Bugs",
-          "link": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
-          "summary": "Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution.",
-          "date": "2026-12-04T20:39:25+00:00",
           "source": "Dark Reading"
         }
       ]
