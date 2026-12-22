@@ -1,10 +1,17 @@
 {
-  "generated_at": "2026-12-22T17:54:13.730116+00:00",
+  "generated_at": "2026-12-22T21:11:03.399632+00:00",
   "feeds": {
     "BleepingComputer": {
       "name": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/feed/",
       "articles": [
+        {
+          "title": "German police investigate teen behind AI-built Prime Market drug platform",
+          "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+          "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
+          "date": "2026-12-22T18:50:58+00:00",
+          "source": "BleepingComputer"
+        },
         {
           "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
           "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
@@ -102,13 +109,6 @@
           "summary": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
           "date": "2026-12-21T11:38:02+00:00",
           "source": "BleepingComputer"
-        },
-        {
-          "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
-          "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
-          "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]",
-          "date": "2026-12-21T03:53:54+00:00",
-          "source": "BleepingComputer"
         }
       ]
     },
@@ -117,9 +117,16 @@
       "url": "https://www.darkreading.com/rss.xml",
       "articles": [
         {
-          "title": "AI Auditors Are Training Up to Find Proof of Governance In Action",
+          "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+          "link": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+          "summary": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
+          "date": "2026-12-22T19:22:06+00:00",
+          "source": "Dark Reading"
+        },
+        {
+          "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
           "link": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
-          "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace; it's being followed and enforced.",
+          "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace.",
           "date": "2026-12-21T23:18:38+00:00",
           "source": "Dark Reading"
         },
@@ -457,13 +464,6 @@
           "link": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
           "summary": "Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable.",
           "date": "2026-12-07T22:53:21+00:00",
-          "source": "Dark Reading"
-        },
-        {
-          "title": "FBI: Artex Won't Wait for Human-Speed Containment Measures",
-          "link": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
-          "summary": "A new FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks.",
-          "date": "2026-12-07T21:35:47+00:00",
           "source": "Dark Reading"
         }
       ]
@@ -981,6 +981,20 @@
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "articles": [
         {
+          "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+          "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+          "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in late last week and m…",
+          "date": "2026-12-22T17:42:41+00:00",
+          "source": "The Hacker News"
+        },
+        {
+          "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+          "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+          "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by ZeroBEC, comes after it i…",
+          "date": "2026-12-22T17:31:20+00:00",
+          "source": "The Hacker News"
+        },
+        {
           "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
           "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
           "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been foun…",
@@ -1315,20 +1329,6 @@
           "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to b…",
           "date": "2026-12-17T05:16:22+00:00",
           "source": "The Hacker News"
-        },
-        {
-          "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-          "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-          "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145930 and sits in kTLS, t…",
-          "date": "2026-12-16T19:26:51+00:00",
-          "source": "The Hacker News"
-        },
-        {
-          "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-          "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-          "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, whic…",
-          "date": "2026-12-16T18:49:03+00:00",
-          "source": "The Hacker News"
         }
       ]
     },
@@ -1336,6 +1336,13 @@
       "name": "CISA Advisories",
       "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
       "articles": [
+        {
+          "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+          "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability These types of vulnerabiliti…",
+          "date": "2026-12-22T12:00:00+00:00",
+          "source": "CISA Advisories"
+        },
         {
           "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
           "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
@@ -1407,13 +1414,6 @@
           "source": "CISA Advisories"
         },
         {
-          "title": "Netis Systems MW5360",
-          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
-          "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following versions of Netis Systems MW5360 are affected: MW5360 Router <=V1.0.1.7563 (CVE…",
-          "date": "2026-12-17T12:00:00+00:00",
-          "source": "CISA Advisories"
-        },
-        {
           "title": "LPD-MAX LPD-503",
           "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
           "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration. The following versions of LPD-MAX LPD-503 are affected: LPD-503 vers:all/* (CVE-2026-123793) CVSS Vendor Equipment v3 9.8 LPD-MAX …",
@@ -1428,6 +1428,13 @@
           "source": "CISA Advisories"
         },
         {
+          "title": "Netis Systems MW5360",
+          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
+          "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following versions of Netis Systems MW5360 are affected: MW5360 Router <=V1.0.1.7563 (CVE…",
+          "date": "2026-12-17T12:00:00+00:00",
+          "source": "CISA Advisories"
+        },
+        {
           "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
           "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
           "summary": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2022-32793 …",
@@ -1435,9 +1442,9 @@
           "source": "CISA Advisories"
         },
         {
-          "title": "Siemens Polarion",
-          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
-          "summary": "View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version. The following versions …",
+          "title": "Schneider Electric PowerLogic Engineering Suite",
+          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
+          "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment for configuration, int…",
           "date": "2026-12-15T12:00:00+00:00",
           "source": "CISA Advisories"
         },
@@ -1456,16 +1463,16 @@
           "source": "CISA Advisories"
         },
         {
-          "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-          "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-          "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient Verification of Data Authenti…",
+          "title": "Siemens Private Mendix Platform",
+          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
+          "summary": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is a heap-based out-of…",
           "date": "2026-12-15T12:00:00+00:00",
           "source": "CISA Advisories"
         },
         {
-          "title": "Siemens Private Mendix Platform",
-          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
-          "summary": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is a heap-based out-of…",
+          "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+          "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient Verification of Data Authenti…",
           "date": "2026-12-15T12:00:00+00:00",
           "source": "CISA Advisories"
         },
@@ -1484,6 +1491,13 @@
           "source": "CISA Advisories"
         },
         {
+          "title": "Siemens Building X Access for Android/iOS",
+          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
+          "summary": "View CSAF Summary Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized access to affected application functionality and data. Siemens has released new …",
+          "date": "2026-12-15T12:00:00+00:00",
+          "source": "CISA Advisories"
+        },
+        {
           "title": "Siemens WIBU CodeMeter Runtime",
           "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
           "summary": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected products and recomme…",
@@ -1491,16 +1505,9 @@
           "source": "CISA Advisories"
         },
         {
-          "title": "Schneider Electric PowerLogic Engineering Suite",
-          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
-          "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment for configuration, int…",
-          "date": "2026-12-15T12:00:00+00:00",
-          "source": "CISA Advisories"
-        },
-        {
-          "title": "Siemens Building X Access for Android/iOS",
-          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
-          "summary": "View CSAF Summary Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized access to affected application functionality and data. Siemens has released new …",
+          "title": "Siemens Tecnomatix Plant Simulation",
+          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
+          "summary": "View CSAF Summary Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to arbitrary code executio…",
           "date": "2026-12-15T12:00:00+00:00",
           "source": "CISA Advisories"
         },
@@ -1526,13 +1533,6 @@
           "source": "CISA Advisories"
         },
         {
-          "title": "Siemens SCALANCE LPE9403 and LPE9423",
-          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10",
-          "summary": "View CSAF Summary SCALANCE LPE9403 and LPE9423 with Firmware ≤ V5.0 contain memory corruption vulnerabilities. This could allow an unauthenticated attacker with adjacent network access to cause a denial-of-service condition. Siemens recommends mitigations for products where fixes are not or not yet …",
-          "date": "2026-12-15T12:00:00+00:00",
-          "source": "CISA Advisories"
-        },
-        {
           "title": "Siemens debsbom",
           "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
           "summary": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages. Siemens has releas…",
@@ -1540,9 +1540,9 @@
           "source": "CISA Advisories"
         },
         {
-          "title": "Siemens Tecnomatix Plant Simulation",
-          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
-          "summary": "View CSAF Summary Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to arbitrary code executio…",
+          "title": "Siemens Polarion",
+          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
+          "summary": "View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version. The following versions …",
           "date": "2026-12-15T12:00:00+00:00",
           "source": "CISA Advisories"
         }
