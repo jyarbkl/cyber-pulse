@@ -1,10 +1,31 @@
 {
-  "generated_at": "2026-12-23T17:47:49.671179+00:00",
+  "generated_at": "2026-12-23T20:58:50.306711+00:00",
   "feeds": {
     "BleepingComputer": {
       "name": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/feed/",
       "articles": [
+        {
+          "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+          "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+          "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+          "date": "2026-12-23T20:56:29+00:00",
+          "source": "BleepingComputer"
+        },
+        {
+          "title": "Australian agencies pause online services over holidays to thwart hackers",
+          "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+          "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
+          "date": "2026-12-23T20:19:22+00:00",
+          "source": "BleepingComputer"
+        },
+        {
+          "title": "W3C resets all account passwords after hackers breach its systems",
+          "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+          "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
+          "date": "2026-12-23T18:33:14+00:00",
+          "source": "BleepingComputer"
+        },
         {
           "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
           "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
@@ -88,27 +109,6 @@
           "summary": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
           "date": "2026-12-22T12:17:34+00:00",
           "source": "BleepingComputer"
-        },
-        {
-          "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-          "link": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
-          "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
-          "date": "2026-12-22T11:11:31+00:00",
-          "source": "BleepingComputer"
-        },
-        {
-          "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-          "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-          "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
-          "date": "2026-12-22T10:05:05+00:00",
-          "source": "BleepingComputer"
-        },
-        {
-          "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
-          "link": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
-          "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
-          "date": "2026-12-22T09:01:11+00:00",
-          "source": "BleepingComputer"
         }
       ]
     },
@@ -116,6 +116,20 @@
       "name": "Dark Reading",
       "url": "https://www.darkreading.com/rss.xml",
       "articles": [
+        {
+          "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+          "link": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+          "summary": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.",
+          "date": "2026-12-23T20:00:16+00:00",
+          "source": "Dark Reading"
+        },
+        {
+          "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+          "link": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
+          "summary": "A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers.",
+          "date": "2026-12-23T17:05:31+00:00",
+          "source": "Dark Reading"
+        },
         {
           "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
           "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
@@ -450,20 +464,6 @@
           "link": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
           "summary": "December's release included patches for two zero-days under active exploitation and a critical .NET flaw dubbed \"NemesIIS.\"",
           "date": "2026-12-08T22:35:06+00:00",
-          "source": "Dark Reading"
-        },
-        {
-          "title": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
-          "link": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
-          "summary": "Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and infiltrate corporate networks.",
-          "date": "2026-12-08T21:38:32+00:00",
-          "source": "Dark Reading"
-        },
-        {
-          "title": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months",
-          "link": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
-          "summary": "A sprawling Mops Stealer campaign spent months building up fake GitHub activity before unleashing more than 3,500 malicious repositories in less than a day.",
-          "date": "2026-12-08T21:19:05+00:00",
           "source": "Dark Reading"
         }
       ]
@@ -981,6 +981,13 @@
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "articles": [
         {
+          "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+          "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+          "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports a…",
+          "date": "2026-12-23T19:36:16+00:00",
+          "source": "The Hacker News"
+        },
+        {
           "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
           "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
           "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp ac…",
@@ -1322,13 +1329,6 @@
           "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What's interesting this …",
           "date": "2026-12-17T18:55:47+00:00",
           "source": "The Hacker News"
-        },
-        {
-          "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
-          "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
-          "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today. Where a server's setup allows it, each of the two l…",
-          "date": "2026-12-17T14:55:00+00:00",
-          "source": "The Hacker News"
         }
       ]
     },
@@ -1336,6 +1336,13 @@
       "name": "CISA Advisories",
       "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
       "articles": [
+        {
+          "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+          "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability CVE-2026-144980 Six Apart Movable Type Observable Discrepancy Vulnerability CVE-2026-1564…",
+          "date": "2026-12-23T12:00:00+00:00",
+          "source": "CISA Advisories"
+        },
         {
           "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
           "link": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
@@ -1421,16 +1428,16 @@
           "source": "CISA Advisories"
         },
         {
-          "title": "Oxford Instruments Imaris Viewer",
-          "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
-          "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-155310, CVE-2026-155311) CVSS Vendor Equipment v3 …",
+          "title": "Netis Systems MW5360",
+          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
+          "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following versions of Netis Systems MW5360 are affected: MW5360 Router <=V1.0.1.7563 (CVE…",
           "date": "2026-12-17T12:00:00+00:00",
           "source": "CISA Advisories"
         },
         {
-          "title": "Netis Systems MW5360",
-          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
-          "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following versions of Netis Systems MW5360 are affected: MW5360 Router <=V1.0.1.7563 (CVE…",
+          "title": "Oxford Instruments Imaris Viewer",
+          "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
+          "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-155310, CVE-2026-155311) CVSS Vendor Equipment v3 …",
           "date": "2026-12-17T12:00:00+00:00",
           "source": "CISA Advisories"
         },
@@ -1459,13 +1466,6 @@
           "title": "Siemens SIMATIC S7-1500",
           "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
           "summary": "View CSAF Summary SIMATIC S7-1500 devices contain two vulnerabilities in PUT/GET and BRCV SFB that could allow an unauthenticated remote attacker to disclose unintended memory contents or cause a denial-of-service condition, potentially compromising the confidentiality and availability of affected d…",
-          "date": "2026-12-15T12:00:00+00:00",
-          "source": "CISA Advisories"
-        },
-        {
-          "title": "Siemens Private Mendix Platform",
-          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
-          "summary": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is a heap-based out-of…",
           "date": "2026-12-15T12:00:00+00:00",
           "source": "CISA Advisories"
         },
@@ -1505,6 +1505,13 @@
           "source": "CISA Advisories"
         },
         {
+          "title": "Siemens Polarion",
+          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
+          "summary": "View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version. The following versions …",
+          "date": "2026-12-15T12:00:00+00:00",
+          "source": "CISA Advisories"
+        },
+        {
           "title": "Siemens Tecnomatix Plant Simulation",
           "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
           "summary": "View CSAF Summary Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to arbitrary code executio…",
@@ -1536,13 +1543,6 @@
           "title": "Siemens debsbom",
           "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
           "summary": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages. Siemens has releas…",
-          "date": "2026-12-15T12:00:00+00:00",
-          "source": "CISA Advisories"
-        },
-        {
-          "title": "Siemens Polarion",
-          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
-          "summary": "View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version. The following versions …",
           "date": "2026-12-15T12:00:00+00:00",
           "source": "CISA Advisories"
         }
