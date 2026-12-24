@@ -1,10 +1,38 @@
 {
-  "generated_at": "2026-12-23T20:58:50.306711+00:00",
+  "generated_at": "2026-12-24T17:36:32.944977+00:00",
   "feeds": {
     "BleepingComputer": {
       "name": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/feed/",
       "articles": [
+        {
+          "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+          "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+          "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+          "date": "2026-12-24T14:00:43+00:00",
+          "source": "BleepingComputer"
+        },
+        {
+          "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+          "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+          "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+          "date": "2026-12-24T13:02:50+00:00",
+          "source": "BleepingComputer"
+        },
+        {
+          "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+          "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+          "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+          "date": "2026-12-24T10:50:25+00:00",
+          "source": "BleepingComputer"
+        },
+        {
+          "title": "MongoDB warns of critical flaw enabling admin password resets",
+          "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+          "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
+          "date": "2026-12-24T09:49:51+00:00",
+          "source": "BleepingComputer"
+        },
         {
           "title": "Casio says Yotpo breach exposed 1.35 million customer records",
           "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
@@ -81,34 +109,6 @@
           "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
           "date": "2026-12-22T21:25:12+00:00",
           "source": "BleepingComputer"
-        },
-        {
-          "title": "German police investigate teen behind AI-built Prime Market drug platform",
-          "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
-          "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
-          "date": "2026-12-22T18:50:58+00:00",
-          "source": "BleepingComputer"
-        },
-        {
-          "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-          "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-          "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
-          "date": "2026-12-22T16:32:08+00:00",
-          "source": "BleepingComputer"
-        },
-        {
-          "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-          "link": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-          "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
-          "date": "2026-12-22T15:36:47+00:00",
-          "source": "BleepingComputer"
-        },
-        {
-          "title": "Archetyp dark web marketplace admin gets nine years in prison",
-          "link": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
-          "summary": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
-          "date": "2026-12-22T12:17:34+00:00",
-          "source": "BleepingComputer"
         }
       ]
     },
@@ -117,10 +117,38 @@
       "url": "https://www.darkreading.com/rss.xml",
       "articles": [
         {
+          "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
+          "link": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
+          "summary": "Security culture works best when the dull, essential routines become the easiest thing for people to do.",
+          "date": "2026-12-24T14:30:00+00:00",
+          "source": "Dark Reading"
+        },
+        {
+          "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
+          "link": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
+          "summary": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.",
+          "date": "2026-12-24T14:00:33+00:00",
+          "source": "Dark Reading"
+        },
+        {
+          "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
+          "link": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
+          "summary": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
+          "date": "2026-12-23T22:51:14+00:00",
+          "source": "Dark Reading"
+        },
+        {
           "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
           "link": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
           "summary": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.",
           "date": "2026-12-23T20:00:16+00:00",
+          "source": "Dark Reading"
+        },
+        {
+          "title": "Healthcare Gets New AI-Focused Playbooks",
+          "link": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
+          "summary": "Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations.",
+          "date": "2026-12-23T18:49:38+00:00",
           "source": "Dark Reading"
         },
         {
@@ -437,34 +465,6 @@
           "summary": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack, with an AI-assisted component.",
           "date": "2026-12-09T21:14:07+00:00",
           "source": "Dark Reading"
-        },
-        {
-          "title": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
-          "link": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
-          "summary": "The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents.",
-          "date": "2026-12-09T16:58:35+00:00",
-          "source": "Dark Reading"
-        },
-        {
-          "title": "Linux Bug Enables Sandbox Escape in Claude Cowork",
-          "link": "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
-          "summary": "Your AI agent can be just as useful to attackers as it is to you, allowing them to quietly run code on your machine while you're not looking.",
-          "date": "2026-12-09T15:41:45+00:00",
-          "source": "Dark Reading"
-        },
-        {
-          "title": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches",
-          "link": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
-          "summary": "Threat actors hit three Asian financial centers within days, prompting regulators to urge banks and consumers to shore up security.",
-          "date": "2026-12-09T02:00:00+00:00",
-          "source": "Dark Reading"
-        },
-        {
-          "title": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
-          "link": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
-          "summary": "December's release included patches for two zero-days under active exploitation and a critical .NET flaw dubbed \"NemesIIS.\"",
-          "date": "2026-12-08T22:35:06+00:00",
-          "source": "Dark Reading"
         }
       ]
     },
@@ -551,7 +551,7 @@
         {
           "title": "Risky Bulletin: Germany takes down AI-coded dark web marketplace",
           "link": "https://risky.biz/risky-bulletin-germany-takes-down-ai-coded-dark-web-marketplace/",
-          "summary": "Yazio breach: Calorie-tracking and dieting app Yazio says it was hacked in November and hackers stole its users' data. Per OAG data breach portals, the leak impacted over 26 million users. [ Yazio ] Tauron hack in Poland: A second Polish energy company got hit by hackers last week. Tauron was hit af…",
+          "summary": "Australia Home Affairs hacked: Australia's Department of Home Affairs is investigating a cybersecurity incident against \"non-core online services.\" [ ABC ] Nova Scotia government hack: After the Alberta state government disclosed a breach last week, it's now Nova Scotia's turn. Officials linked the …",
           "date": "2026-12-23T16:49:42+00:00",
           "source": "Risky Biz Newsletters"
         },
@@ -905,6 +905,41 @@
       "url": "https://www.securityweek.com/feed/",
       "articles": [
         {
+          "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+          "link": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+          "summary": "The vulnerabilities could allow attackers to create administrator accounts and use them to access the application. The post CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days appeared first on SecurityWeek .",
+          "date": "2026-12-24T12:34:14+00:00",
+          "source": "SecurityWeek"
+        },
+        {
+          "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+          "link": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+          "summary": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information. The post Three Movable Type Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .",
+          "date": "2026-12-24T12:25:47+00:00",
+          "source": "SecurityWeek"
+        },
+        {
+          "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+          "link": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+          "summary": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek .",
+          "date": "2026-12-24T12:19:04+00:00",
+          "source": "SecurityWeek"
+        },
+        {
+          "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
+          "link": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
+          "summary": "The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on SecurityWeek .",
+          "date": "2026-12-24T08:59:53+00:00",
+          "source": "SecurityWeek"
+        },
+        {
+          "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+          "link": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+          "summary": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October. The post Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner appeared first on SecurityWeek .",
+          "date": "2026-12-24T06:29:15+00:00",
+          "source": "SecurityWeek"
+        },
+        {
           "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
           "link": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
           "summary": "The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions. The post AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe appeared first on SecurityWeek .",
@@ -938,41 +973,6 @@
           "summary": "The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived. The post Critical Trellix Vulnerabilities Linked to Zero-Day Attacks appeared first on SecurityWeek .",
           "date": "2026-12-23T06:47:22+00:00",
           "source": "SecurityWeek"
-        },
-        {
-          "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
-          "link": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
-          "summary": "Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information. The post Hackers Accessed Data of 26.5 Million Yazio Users appeared first on SecurityWeek .",
-          "date": "2026-12-22T16:33:51+00:00",
-          "source": "SecurityWeek"
-        },
-        {
-          "title": "Game Over: Continue?",
-          "link": "https://www.securityweek.com/game-over-continue/",
-          "summary": "Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever. The post Game Over: Continue? appeared first on SecurityWeek .",
-          "date": "2026-12-22T14:30:00+00:00",
-          "source": "SecurityWeek"
-        },
-        {
-          "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
-          "link": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
-          "summary": "GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches. The post OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code appeared first on SecurityWeek .",
-          "date": "2026-12-22T13:47:29+00:00",
-          "source": "SecurityWeek"
-        },
-        {
-          "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
-          "link": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
-          "summary": "The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries. The post Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks appeared first on SecurityWeek .",
-          "date": "2026-12-22T13:33:46+00:00",
-          "source": "SecurityWeek"
-        },
-        {
-          "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
-          "link": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
-          "summary": "A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names. The post 1 Million Email Addresses Exposed in Nestle Data Breach appeared first on SecurityWeek .",
-          "date": "2026-12-22T12:26:58+00:00",
-          "source": "SecurityWeek"
         }
       ]
     },
@@ -980,6 +980,55 @@
       "name": "The Hacker News",
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "articles": [
+        {
+          "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+          "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+          "summary": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. The software company said it has been made aware of \"complex AI-generated multi-step attacks\" that are being develop…",
+          "date": "2026-12-24T16:02:30+00:00",
+          "source": "The Hacker News"
+        },
+        {
+          "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+          "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+          "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News ahead …",
+          "date": "2026-12-24T14:09:37+00:00",
+          "source": "The Hacker News"
+        },
+        {
+          "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+          "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+          "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of…",
+          "date": "2026-12-24T14:06:20+00:00",
+          "source": "The Hacker News"
+        },
+        {
+          "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+          "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+          "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring m…",
+          "date": "2026-12-24T09:24:19+00:00",
+          "source": "The Hacker News"
+        },
+        {
+          "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+          "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+          "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vul…",
+          "date": "2026-12-24T09:24:16+00:00",
+          "source": "The Hacker News"
+        },
+        {
+          "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+          "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+          "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, ch…",
+          "date": "2026-12-24T06:32:03+00:00",
+          "source": "The Hacker News"
+        },
+        {
+          "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+          "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+          "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-…",
+          "date": "2026-12-24T05:48:28+00:00",
+          "source": "The Hacker News"
+        },
         {
           "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
           "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
@@ -1280,55 +1329,6 @@
           "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The first vulnerabilit…",
           "date": "2026-12-18T08:56:08+00:00",
           "source": "The Hacker News"
-        },
-        {
-          "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-          "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-          "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday. The company found no evidence that encrypted vaul…",
-          "date": "2026-12-18T06:04:58+00:00",
-          "source": "The Hacker News"
-        },
-        {
-          "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-          "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-          "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an af…",
-          "date": "2026-12-18T06:00:54+00:00",
-          "source": "The Hacker News"
-        },
-        {
-          "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-          "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-          "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an…",
-          "date": "2026-12-18T05:21:43+00:00",
-          "source": "The Hacker News"
-        },
-        {
-          "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-          "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-          "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass i…",
-          "date": "2026-12-18T05:21:26+00:00",
-          "source": "The Hacker News"
-        },
-        {
-          "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-          "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-          "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. Four of the 13 vulnerabilities can lead to co…",
-          "date": "2026-12-18T05:18:19+00:00",
-          "source": "The Hacker News"
-        },
-        {
-          "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-          "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-          "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed t…",
-          "date": "2026-12-17T19:48:21+00:00",
-          "source": "The Hacker News"
-        },
-        {
-          "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-          "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-          "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What's interesting this …",
-          "date": "2026-12-17T18:55:47+00:00",
-          "source": "The Hacker News"
         }
       ]
     },
@@ -1553,6 +1553,13 @@
       "url": "https://www.microsoft.com/en-us/security/blog/feed/",
       "articles": [
         {
+          "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
+          "link": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+          "summary": "AI-powered attacks are getting cheaper, but they're not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes. The post Behind the prompts: What agentic attackers’ own conversations reveal appeared first on Microsoft Secur…",
+          "date": "2026-12-23T22:22:29+00:00",
+          "source": "Microsoft Security Blog"
+        },
+        {
           "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
           "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
           "summary": "Storm-3429 used valid Ivanti-linked app secrets to sign in to Microsoft Entra tenants and search mailboxes. Learn how to investigate, contain, and recover. The post Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access appeared first on…",
@@ -1613,13 +1620,6 @@
           "link": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
           "summary": "Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender. The post Agentic offensive framework used in…",
           "date": "2026-12-14T18:45:07+00:00",
-          "source": "Microsoft Security Blog"
-        },
-        {
-          "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
-          "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
-          "summary": "Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called agentic offensive frameworks (AOFs). These frameworks use AI agents to plan, adapt…",
-          "date": "2026-12-12T03:20:24+00:00",
           "source": "Microsoft Security Blog"
         }
       ]
