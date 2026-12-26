@@ -1,10 +1,17 @@
 {
-  "generated_at": "2026-12-26T16:47:54.824830+00:00",
+  "generated_at": "2026-12-26T19:49:10.602963+00:00",
   "feeds": {
     "BleepingComputer": {
       "name": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/feed/",
       "articles": [
+        {
+          "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+          "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+          "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+          "date": "2026-12-26T16:49:38+00:00",
+          "source": "BleepingComputer"
+        },
         {
           "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
           "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
@@ -101,13 +108,6 @@
           "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
           "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
           "date": "2026-12-23T13:54:39+00:00",
-          "source": "BleepingComputer"
-        },
-        {
-          "title": "Financial services giant Voya discloses data breach affecting advisors",
-          "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-          "summary": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
-          "date": "2026-12-23T10:40:05+00:00",
           "source": "BleepingComputer"
         }
       ]
