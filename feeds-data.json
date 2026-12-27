@@ -1,10 +1,24 @@
 {
-  "generated_at": "2026-12-26T19:49:10.602963+00:00",
+  "generated_at": "2026-12-27T17:18:18.919809+00:00",
   "feeds": {
     "BleepingComputer": {
       "name": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/feed/",
       "articles": [
+        {
+          "title": "Vodafone data breach exposes banking details of some UK customers",
+          "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+          "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+          "date": "2026-12-27T16:40:59+00:00",
+          "source": "BleepingComputer"
+        },
+        {
+          "title": "Rogers warns of data breach impacting internet and TV customers",
+          "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+          "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+          "date": "2026-12-27T15:37:46+00:00",
+          "source": "BleepingComputer"
+        },
         {
           "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
           "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
@@ -94,20 +108,6 @@
           "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
           "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
           "date": "2026-12-23T17:40:49+00:00",
-          "source": "BleepingComputer"
-        },
-        {
-          "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-          "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
-          "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
-          "date": "2026-12-23T15:00:10+00:00",
-          "source": "BleepingComputer"
-        },
-        {
-          "title": "Game marketplace itch.io discloses data breach affecting early users",
-          "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-          "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
-          "date": "2026-12-23T13:54:39+00:00",
           "source": "BleepingComputer"
         }
       ]
@@ -1781,6 +1781,13 @@
       "url": "https://isc.sans.edu/rssfeed.xml",
       "articles": [
         {
+          "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
+          "link": "https://isc.sans.edu/diary/rss/33656",
+          "summary": "Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs.",
+          "date": "2026-12-27T09:37:43+00:00",
+          "source": "SANS ISC"
+        },
+        {
           "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
           "link": "https://isc.sans.edu/diary/rss/33654",
           "summary": "Wireshark has a new, nifty feature: distribution statistics.",
@@ -1841,13 +1848,6 @@
           "link": "https://isc.sans.edu/diary/rss/33636",
           "summary": "If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, your inbox and/or chat channels (or worse yet, your manager&#;x26;#;39;s) are flood…",
           "date": "2026-12-18T01:04:20+00:00",
-          "source": "SANS ISC"
-        },
-        {
-          "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins &#x5b;Guest Diary&#x5d;, (Thu, Dec 17th)",
-          "link": "https://isc.sans.edu/diary/rss/33596",
-          "summary": "[This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program]",
-          "date": "2026-12-17T11:41:08+00:00",
           "source": "SANS ISC"
         }
       ]
