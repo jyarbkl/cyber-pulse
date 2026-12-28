@@ -1,10 +1,52 @@
 {
-  "generated_at": "2026-12-27T20:16:37.635000+00:00",
+  "generated_at": "2026-12-28T21:25:36.326561+00:00",
   "feeds": {
     "BleepingComputer": {
       "name": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/feed/",
       "articles": [
+        {
+          "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+          "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+          "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+          "date": "2026-12-28T19:59:35+00:00",
+          "source": "BleepingComputer"
+        },
+        {
+          "title": "Mistral AI discloses breach, asks users to rotate credentials",
+          "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+          "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+          "date": "2026-12-28T15:45:22+00:00",
+          "source": "BleepingComputer"
+        },
+        {
+          "title": "Anthropic removes Claude app system scanner after privacy backlash",
+          "link": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+          "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
+          "date": "2026-12-28T15:23:54+00:00",
+          "source": "BleepingComputer"
+        },
+        {
+          "title": "Microsoft to disable Exchange Online basic auth by default in January",
+          "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+          "summary": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
+          "date": "2026-12-28T14:39:18+00:00",
+          "source": "BleepingComputer"
+        },
+        {
+          "title": "Microsoft Teams now lets admins block custom file extensions",
+          "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+          "summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
+          "date": "2026-12-28T13:28:56+00:00",
+          "source": "BleepingComputer"
+        },
+        {
+          "title": "Academic publishing giant Springer Nature hit by cyberattack",
+          "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+          "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
+          "date": "2026-12-28T12:23:41+00:00",
+          "source": "BleepingComputer"
+        },
         {
           "title": "Vodafone data breach exposes banking details of some UK customers",
           "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
@@ -67,48 +109,6 @@
           "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
           "date": "2026-12-24T13:02:50+00:00",
           "source": "BleepingComputer"
-        },
-        {
-          "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-          "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-          "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
-          "date": "2026-12-24T10:50:25+00:00",
-          "source": "BleepingComputer"
-        },
-        {
-          "title": "MongoDB warns of critical flaw enabling admin password resets",
-          "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-          "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
-          "date": "2026-12-24T09:49:51+00:00",
-          "source": "BleepingComputer"
-        },
-        {
-          "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-          "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-          "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
-          "date": "2026-12-23T20:56:29+00:00",
-          "source": "BleepingComputer"
-        },
-        {
-          "title": "Australian agencies pause online services over holidays to thwart hackers",
-          "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-          "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
-          "date": "2026-12-23T20:19:22+00:00",
-          "source": "BleepingComputer"
-        },
-        {
-          "title": "W3C resets all account passwords after hackers breach its systems",
-          "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-          "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
-          "date": "2026-12-23T18:33:14+00:00",
-          "source": "BleepingComputer"
-        },
-        {
-          "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-          "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-          "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
-          "date": "2026-12-23T17:40:49+00:00",
-          "source": "BleepingComputer"
         }
       ]
     },
@@ -116,6 +116,13 @@
       "name": "Dark Reading",
       "url": "https://www.darkreading.com/rss.xml",
       "articles": [
+        {
+          "title": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
+          "link": "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation",
+          "summary": "A year after Dark Reading’s 2026 prediction roundup, the results show which cybersecurity trends accelerated, which stalled, and where AI changed the story without rewriting the fundamentals.",
+          "date": "2026-12-28T14:00:00+00:00",
+          "source": "Dark Reading"
+        },
         {
           "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
           "link": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
@@ -457,13 +464,6 @@
           "link": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
           "summary": "CVE-2026-142748, a remote code execution flaw affecting Microsoft's Internet Information Services (IIS), could have a broad reach across the tech ecosystem.",
           "date": "2026-12-09T22:52:05+00:00",
-          "source": "Dark Reading"
-        },
-        {
-          "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
-          "link": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
-          "summary": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack, with an AI-assisted component.",
-          "date": "2026-12-09T21:14:07+00:00",
           "source": "Dark Reading"
         }
       ]
@@ -905,6 +905,48 @@
       "url": "https://www.securityweek.com/feed/",
       "articles": [
         {
+          "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+          "link": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+          "summary": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories. The post Mistral AI Discloses Security Breach Affecting Vibe Users appeared first on SecurityWeek .",
+          "date": "2026-12-28T12:15:22+00:00",
+          "source": "SecurityWeek"
+        },
+        {
+          "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+          "link": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+          "summary": "The company said “limited information” about some customers was accessed and that affected users were told by email. The post UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack appeared first on SecurityWeek .",
+          "date": "2026-12-28T09:57:23+00:00",
+          "source": "SecurityWeek"
+        },
+        {
+          "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+          "link": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+          "summary": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud. The post Blackboard Breach Triggers Global Learning Platform Outage appeared first on SecurityWeek .",
+          "date": "2026-12-28T09:04:53+00:00",
+          "source": "SecurityWeek"
+        },
+        {
+          "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+          "link": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+          "summary": "The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches. The post Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns appeared first on SecurityWeek .",
+          "date": "2026-12-28T07:50:08+00:00",
+          "source": "SecurityWeek"
+        },
+        {
+          "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+          "link": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+          "summary": "PaperCut recommends disconnecting servers from the internet until patches are released on December 28. The post PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks appeared first on SecurityWeek .",
+          "date": "2026-12-28T07:27:09+00:00",
+          "source": "SecurityWeek"
+        },
+        {
+          "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+          "link": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+          "summary": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces. The post Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 appeared first on SecurityWeek .",
+          "date": "2026-12-28T05:41:08+00:00",
+          "source": "SecurityWeek"
+        },
+        {
           "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
           "link": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
           "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek…",
@@ -931,48 +973,6 @@
           "summary": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek .",
           "date": "2026-12-24T12:19:04+00:00",
           "source": "SecurityWeek"
-        },
-        {
-          "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
-          "link": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
-          "summary": "The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on SecurityWeek .",
-          "date": "2026-12-24T08:59:53+00:00",
-          "source": "SecurityWeek"
-        },
-        {
-          "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
-          "link": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
-          "summary": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October. The post Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner appeared first on SecurityWeek .",
-          "date": "2026-12-24T06:29:15+00:00",
-          "source": "SecurityWeek"
-        },
-        {
-          "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
-          "link": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
-          "summary": "The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions. The post AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe appeared first on SecurityWeek .",
-          "date": "2026-12-23T13:49:52+00:00",
-          "source": "SecurityWeek"
-        },
-        {
-          "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
-          "link": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
-          "summary": "Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications. The post Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk appeared first on SecurityWeek .",
-          "date": "2026-12-23T11:49:58+00:00",
-          "source": "SecurityWeek"
-        },
-        {
-          "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
-          "link": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
-          "summary": "The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances. The post CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day appeared first on SecurityWeek .",
-          "date": "2026-12-23T09:22:29+00:00",
-          "source": "SecurityWeek"
-        },
-        {
-          "title": "Voya Financial Discloses Data Breach Impacting Thousands",
-          "link": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
-          "summary": "Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers. The post Voya Financial Discloses Data Breach Impacting Thousands appeared first on SecurityWeek .",
-          "date": "2026-12-23T09:15:10+00:00",
-          "source": "SecurityWeek"
         }
       ]
     },
@@ -980,6 +980,76 @@
       "name": "The Hacker News",
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "articles": [
+        {
+          "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+          "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+          "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started w…",
+          "date": "2026-12-28T17:00:39+00:00",
+          "source": "The Hacker News"
+        },
+        {
+          "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+          "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+          "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed by Broadcom's cybers…",
+          "date": "2026-12-28T16:27:40+00:00",
+          "source": "The Hacker News"
+        },
+        {
+          "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+          "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+          "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that run …",
+          "date": "2026-12-28T16:09:24+00:00",
+          "source": "The Hacker News"
+        },
+        {
+          "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+          "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+          "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to SafeDep, is split across the three packages so that no single pac…",
+          "date": "2026-12-28T16:04:50+00:00",
+          "source": "The Hacker News"
+        },
+        {
+          "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+          "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+          "summary": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. To that end, the company has updated its Generative AI P…",
+          "date": "2026-12-28T15:47:05+00:00",
+          "source": "The Hacker News"
+        },
+        {
+          "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+          "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+          "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory, published yesterday on th…",
+          "date": "2026-12-28T05:46:55+00:00",
+          "source": "The Hacker News"
+        },
+        {
+          "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+          "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+          "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected …",
+          "date": "2026-12-28T04:34:56+00:00",
+          "source": "The Hacker News"
+        },
+        {
+          "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+          "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+          "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alon…",
+          "date": "2026-12-28T04:16:20+00:00",
+          "source": "The Hacker News"
+        },
+        {
+          "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+          "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+          "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that managed service providers…",
+          "date": "2026-12-28T03:49:24+00:00",
+          "source": "The Hacker News"
+        },
+        {
+          "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+          "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+          "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it.…",
+          "date": "2026-12-28T03:04:29+00:00",
+          "source": "The Hacker News"
+        },
         {
           "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
           "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
@@ -1259,76 +1329,6 @@
           "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429. …",
           "date": "2026-12-22T02:28:11+00:00",
           "source": "The Hacker News"
-        },
-        {
-          "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
-          "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
-          "summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual acti…",
-          "date": "2026-12-22T02:26:28+00:00",
-          "source": "The Hacker News"
-        },
-        {
-          "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-          "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-          "summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the attack have been used against a limited number of customer envi…",
-          "date": "2026-12-21T18:53:31+00:00",
-          "source": "The Hacker News"
-        },
-        {
-          "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
-          "link": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
-          "summary": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named the targets for the first time at the suspect's first public hearing in Rotterda…",
-          "date": "2026-12-21T18:33:29+00:00",
-          "source": "The Hacker News"
-        },
-        {
-          "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
-          "link": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
-          "summary": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown. The attack begins with a bug in how the app saves incoming attachments, chains s…",
-          "date": "2026-12-21T18:09:44+00:00",
-          "source": "The Hacker News"
-        },
-        {
-          "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
-          "link": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
-          "summary": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian security vendor Kaspersky in October 2026, involves the deployment of ValleyRAT (aka Wi…",
-          "date": "2026-12-21T17:56:57+00:00",
-          "source": "The Hacker News"
-        },
-        {
-          "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-          "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-          "summary": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software download…",
-          "date": "2026-12-21T15:10:41+00:00",
-          "source": "The Hacker News"
-        },
-        {
-          "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
-          "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-          "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install coun…",
-          "date": "2026-12-21T12:29:54+00:00",
-          "source": "The Hacker News"
-        },
-        {
-          "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
-          "link": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
-          "summary": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI's test jobs use, which one script ca…",
-          "date": "2026-12-21T12:21:36+00:00",
-          "source": "The Hacker News"
-        },
-        {
-          "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
-          "link": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
-          "summary": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, according to ESET. The p…",
-          "date": "2026-12-21T11:30:25+00:00",
-          "source": "The Hacker News"
-        },
-        {
-          "title": "Your Post-Quantum Migration Needs Five Deadlines",
-          "link": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
-          "summary": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and ML-DSA. It does not …",
-          "date": "2026-12-21T11:30:00+00:00",
-          "source": "The Hacker News"
         }
       ]
     },
@@ -1336,6 +1336,13 @@
       "name": "CISA Advisories",
       "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
       "articles": [
+        {
+          "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+          "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or …",
+          "date": "2026-12-28T12:00:00+00:00",
+          "source": "CISA Advisories"
+        },
         {
           "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
           "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
@@ -1449,9 +1456,9 @@
           "source": "CISA Advisories"
         },
         {
-          "title": "Schneider Electric PowerLogic Engineering Suite",
-          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
-          "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment for configuration, int…",
+          "title": "Siemens WIBU CodeMeter Runtime",
+          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
+          "summary": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected products and recomme…",
           "date": "2026-12-15T12:00:00+00:00",
           "source": "CISA Advisories"
         },
@@ -1470,16 +1477,16 @@
           "source": "CISA Advisories"
         },
         {
-          "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-          "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-          "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient Verification of Data Authenti…",
+          "title": "Siemens SIMATIC S7 PLCs Web Server",
+          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14",
+          "summary": "View CSAF Summary SIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request desynchronization when the affected devices are deployed behind an intermediate HTTP proxy. This could p…",
           "date": "2026-12-15T12:00:00+00:00",
           "source": "CISA Advisories"
         },
         {
-          "title": "Siemens SIMATIC S7 PLCs Web Server",
-          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14",
-          "summary": "View CSAF Summary SIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request desynchronization when the affected devices are deployed behind an intermediate HTTP proxy. This could p…",
+          "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+          "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient Verification of Data Authenti…",
           "date": "2026-12-15T12:00:00+00:00",
           "source": "CISA Advisories"
         },
@@ -1498,16 +1505,16 @@
           "source": "CISA Advisories"
         },
         {
-          "title": "Siemens WIBU CodeMeter Runtime",
-          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
-          "summary": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected products and recomme…",
+          "title": "Siemens debsbom",
+          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
+          "summary": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages. Siemens has releas…",
           "date": "2026-12-15T12:00:00+00:00",
           "source": "CISA Advisories"
         },
         {
-          "title": "Siemens Polarion",
-          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
-          "summary": "View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version. The following versions …",
+          "title": "Schneider Electric PowerLogic Engineering Suite",
+          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
+          "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment for configuration, int…",
           "date": "2026-12-15T12:00:00+00:00",
           "source": "CISA Advisories"
         },
@@ -1536,13 +1543,6 @@
           "title": "Schneider Electric Google Brotli Decoder",
           "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
           "summary": "View CSAF Summary Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party software components, including Node.js and Mic…",
-          "date": "2026-12-15T12:00:00+00:00",
-          "source": "CISA Advisories"
-        },
-        {
-          "title": "Siemens debsbom",
-          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
-          "summary": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages. Siemens has releas…",
           "date": "2026-12-15T12:00:00+00:00",
           "source": "CISA Advisories"
         }
