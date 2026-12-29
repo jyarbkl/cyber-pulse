@@ -1,10 +1,24 @@
 {
-  "generated_at": "2026-12-28T21:25:36.326561+00:00",
+  "generated_at": "2026-12-29T00:22:01.124400+00:00",
   "feeds": {
     "BleepingComputer": {
       "name": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/feed/",
       "articles": [
+        {
+          "title": "Japan suspends some online services after My Number Portal breach",
+          "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+          "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
+          "date": "2026-12-28T22:51:08+00:00",
+          "source": "BleepingComputer"
+        },
+        {
+          "title": "Blackboard confirms security breach behind global LMS outage",
+          "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+          "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+          "date": "2026-12-28T21:37:41+00:00",
+          "source": "BleepingComputer"
+        },
         {
           "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
           "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
@@ -95,20 +109,6 @@
           "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
           "date": "2026-12-24T20:35:45+00:00",
           "source": "BleepingComputer"
-        },
-        {
-          "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-          "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-          "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
-          "date": "2026-12-24T14:00:43+00:00",
-          "source": "BleepingComputer"
-        },
-        {
-          "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-          "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-          "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
-          "date": "2026-12-24T13:02:50+00:00",
-          "source": "BleepingComputer"
         }
       ]
     },
@@ -116,6 +116,13 @@
       "name": "Dark Reading",
       "url": "https://www.darkreading.com/rss.xml",
       "articles": [
+        {
+          "title": "A Tour of Hacktivism in the United States",
+          "link": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
+          "summary": "Dark Reading Confidential Episode 24: Threat landscape experts offer an overview of hacktivism in the US, including what is and isn't hacktivism, and who needs to care about it.",
+          "date": "2026-12-28T14:30:00+00:00",
+          "source": "Dark Reading"
+        },
         {
           "title": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
           "link": "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation",
@@ -457,13 +464,6 @@
           "link": "https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses",
           "summary": "Diabetes monitors can be hacked, but certain Chinese IoT vendors aren't rushing to fix them. This poses a real, if not likely, risk to diabetes patients, especially those using automatic insulin pumps.",
           "date": "2026-12-10T11:20:00+00:00",
-          "source": "Dark Reading"
-        },
-        {
-          "title": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
-          "link": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
-          "summary": "CVE-2026-142748, a remote code execution flaw affecting Microsoft's Internet Information Services (IIS), could have a broad reach across the tech ecosystem.",
-          "date": "2026-12-09T22:52:05+00:00",
           "source": "Dark Reading"
         }
       ]
