@@ -1,10 +1,24 @@
 {
-  "generated_at": "2026-12-29T18:40:24.739949+00:00",
+  "generated_at": "2026-12-29T21:58:07.728523+00:00",
   "feeds": {
     "BleepingComputer": {
       "name": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/feed/",
       "articles": [
+        {
+          "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+          "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+          "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+          "date": "2026-12-29T20:36:45+00:00",
+          "source": "BleepingComputer"
+        },
+        {
+          "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+          "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+          "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+          "date": "2026-12-29T19:17:32+00:00",
+          "source": "BleepingComputer"
+        },
         {
           "title": "Wyoming declares state of emergency after flood of cyberattacks",
           "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
@@ -94,20 +108,6 @@
           "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
           "summary": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
           "date": "2026-12-28T14:39:18+00:00",
-          "source": "BleepingComputer"
-        },
-        {
-          "title": "Microsoft Teams now lets admins block custom file extensions",
-          "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
-          "summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
-          "date": "2026-12-28T13:28:56+00:00",
-          "source": "BleepingComputer"
-        },
-        {
-          "title": "Academic publishing giant Springer Nature hit by cyberattack",
-          "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
-          "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
-          "date": "2026-12-28T12:23:41+00:00",
           "source": "BleepingComputer"
         }
       ]
@@ -1337,6 +1337,13 @@
       "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
       "articles": [
         {
+          "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+          "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability CVE-2026-52728 pluginsGLPI GenericObject Improper Control of Generatio…",
+          "date": "2026-12-29T12:00:00+00:00",
+          "source": "CISA Advisories"
+        },
+        {
           "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
           "link": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
           "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or …",
@@ -1529,13 +1536,6 @@
           "title": "Siemens SIMATIC S7 PLCs Web Server",
           "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
           "summary": "View CSAF Summary SIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes through cross-site request forgery. Successful exploitation could …",
-          "date": "2026-12-15T12:00:00+00:00",
-          "source": "CISA Advisories"
-        },
-        {
-          "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
-          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
-          "summary": "View CSAF Summary Schneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project, affecting the CODESYS Control runtime and affecting multiple Schneider Electric products. Failure to apply mitigations provided below may risk unauthenticated remote cod…",
           "date": "2026-12-15T12:00:00+00:00",
           "source": "CISA Advisories"
         },
