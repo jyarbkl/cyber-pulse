@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T18:20:50.063314+00:00",
+  "generated_at": "2026-12-30T21:44:19.103499+00:00",
   "feeds": {
     "BleepingComputer": {
       "name": "BleepingComputer",
@@ -549,6 +549,13 @@
       "url": "https://risky.biz/feeds/newsletters/",
       "articles": [
         {
+          "title": "Risky Bulletin: Hackers stole two Google AI models",
+          "link": "https://risky.biz/risky-bulletin-hackers-stole-two-google-ai-models/",
+          "summary": "Hackers stole two Google AI models: Google says hackers broke into a testing environment and stole the code of two of its AI models—Gemini 4 Hydrogen and Gemini 4 Carbon. [ Google ] French National Assembly hacked: The French government took the French Parliament's website offline after it got defac…",
+          "date": "2026-12-30T18:19:57+00:00",
+          "source": "Risky Biz Newsletters"
+        },
+        {
           "title": "Risky Bulletin: Germany takes down AI-coded dark web marketplace",
           "link": "https://risky.biz/risky-bulletin-germany-takes-down-ai-coded-dark-web-marketplace/",
           "summary": "Australia Home Affairs hacked: Australia's Department of Home Affairs is investigating a cybersecurity incident against \"non-core online services.\" [ ABC ] Nova Scotia government hack: After the Alberta state government disclosed a breach last week, it's now Nova Scotia's turn. Officials linked the …",
@@ -889,13 +896,6 @@
           "link": "https://risky.biz/risky-bulletin-gemini-hacked-three-companies-too/",
           "summary": "There is no intro in this edition as we were a little busy catching up with the biggest news from last week, after our short vacation. The main Risky Business podcast is now on YouTube with video versions of our recent episodes. Below is our latest weekly show with Pat, James, and guest co-host Morg…",
           "date": "2026-09-21T03:32:15+00:00",
-          "source": "Risky Biz Newsletters"
-        },
-        {
-          "title": "Risky Bulletin: Anthropic agents went hacking again",
-          "link": "https://risky.biz/risky-bulletin-anthropic-agents-went-hacking-again/",
-          "summary": "AI company Anthropic has disclosed a fourth incident where one of its AI agents escaped their test environment and hacked a real target. The incident involved the Opus 4.6 model during a Capture The Flag (CTF) challenge, a common cybersecurity test. Anthropic says the model broke its test environmen…",
-          "date": "2026-09-11T02:39:00+00:00",
           "source": "Risky Biz Newsletters"
         }
       ]
@@ -1337,6 +1337,13 @@
       "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
       "articles": [
         {
+          "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+          "summary": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-2026-94182 PaperCut NG/MF Weak Authentication Vulnerability CVE-2026-107101 Trelli…",
+          "date": "2026-12-30T12:00:00+00:00",
+          "source": "CISA Advisories"
+        },
+        {
           "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
           "link": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
           "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability CVE-2026-52728 pluginsGLPI GenericObject Improper Control of Generatio…",
@@ -1435,13 +1442,6 @@
           "source": "CISA Advisories"
         },
         {
-          "title": "LPD-MAX LPD-503",
-          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
-          "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration. The following versions of LPD-MAX LPD-503 are affected: LPD-503 vers:all/* (CVE-2026-123793) CVSS Vendor Equipment v3 9.8 LPD-MAX …",
-          "date": "2026-12-17T12:00:00+00:00",
-          "source": "CISA Advisories"
-        },
-        {
           "title": "Netis Systems MW5360",
           "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
           "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following versions of Netis Systems MW5360 are affected: MW5360 Router <=V1.0.1.7563 (CVE…",
@@ -1456,6 +1456,13 @@
           "source": "CISA Advisories"
         },
         {
+          "title": "LPD-MAX LPD-503",
+          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
+          "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration. The following versions of LPD-MAX LPD-503 are affected: LPD-503 vers:all/* (CVE-2026-123793) CVSS Vendor Equipment v3 9.8 LPD-MAX …",
+          "date": "2026-12-17T12:00:00+00:00",
+          "source": "CISA Advisories"
+        },
+        {
           "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
           "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
           "summary": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2022-32793 …",
@@ -1463,51 +1470,9 @@
           "source": "CISA Advisories"
         },
         {
-          "title": "Siemens WIBU CodeMeter Runtime",
-          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
-          "summary": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected products and recomme…",
-          "date": "2026-12-15T12:00:00+00:00",
-          "source": "CISA Advisories"
-        },
-        {
-          "title": "Siemens SICAM FCM Configurator",
-          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
-          "summary": "View CSAF Summary SICAM FCM Configurator contains a Directory Path Traversal Vulnerability that allows an attacker to overwrite local files, which can lead to arbitrary code execution. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available. The fo…",
-          "date": "2026-12-15T12:00:00+00:00",
-          "source": "CISA Advisories"
-        },
-        {
-          "title": "Siemens SIMATIC S7-1500",
-          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
-          "summary": "View CSAF Summary SIMATIC S7-1500 devices contain two vulnerabilities in PUT/GET and BRCV SFB that could allow an unauthenticated remote attacker to disclose unintended memory contents or cause a denial-of-service condition, potentially compromising the confidentiality and availability of affected d…",
-          "date": "2026-12-15T12:00:00+00:00",
-          "source": "CISA Advisories"
-        },
-        {
-          "title": "Siemens SIMATIC S7 PLCs Web Server",
-          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14",
-          "summary": "View CSAF Summary SIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request desynchronization when the affected devices are deployed behind an intermediate HTTP proxy. This could p…",
-          "date": "2026-12-15T12:00:00+00:00",
-          "source": "CISA Advisories"
-        },
-        {
-          "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-          "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-          "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient Verification of Data Authenti…",
-          "date": "2026-12-15T12:00:00+00:00",
-          "source": "CISA Advisories"
-        },
-        {
-          "title": "Advance Care IP Nurse Call System",
-          "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
-          "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated remote attacker to modify the device settings. The following versions of Advance Care IP Nurse Call System are affected: IP Nurse Call System (web management interface) vers:all/* (CVE-2026-146700) CVSS Ve…",
-          "date": "2026-12-15T12:00:00+00:00",
-          "source": "CISA Advisories"
-        },
-        {
-          "title": "Siemens Building X Access for Android/iOS",
-          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
-          "summary": "View CSAF Summary Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized access to affected application functionality and data. Siemens has released new …",
+          "title": "Schneider Electric Google Brotli Decoder",
+          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
+          "summary": "View CSAF Summary Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party software components, including Node.js and Mic…",
           "date": "2026-12-15T12:00:00+00:00",
           "source": "CISA Advisories"
         },
@@ -1519,9 +1484,9 @@
           "source": "CISA Advisories"
         },
         {
-          "title": "Schneider Electric PowerLogic Engineering Suite",
-          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
-          "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment for configuration, int…",
+          "title": "Siemens SIMATIC S7 PLCs Web Server",
+          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
+          "summary": "View CSAF Summary SIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes through cross-site request forgery. Successful exploitation could …",
           "date": "2026-12-15T12:00:00+00:00",
           "source": "CISA Advisories"
         },
@@ -1533,16 +1498,51 @@
           "source": "CISA Advisories"
         },
         {
-          "title": "Siemens SIMATIC S7 PLCs Web Server",
-          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
-          "summary": "View CSAF Summary SIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes through cross-site request forgery. Successful exploitation could …",
+          "title": "Schneider Electric PowerLogic Engineering Suite",
+          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
+          "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment for configuration, int…",
           "date": "2026-12-15T12:00:00+00:00",
           "source": "CISA Advisories"
         },
         {
-          "title": "Schneider Electric Google Brotli Decoder",
-          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
-          "summary": "View CSAF Summary Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party software components, including Node.js and Mic…",
+          "title": "Siemens WIBU CodeMeter Runtime",
+          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
+          "summary": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected products and recomme…",
+          "date": "2026-12-15T12:00:00+00:00",
+          "source": "CISA Advisories"
+        },
+        {
+          "title": "Siemens Building X Access for Android/iOS",
+          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
+          "summary": "View CSAF Summary Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized access to affected application functionality and data. Siemens has released new …",
+          "date": "2026-12-15T12:00:00+00:00",
+          "source": "CISA Advisories"
+        },
+        {
+          "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+          "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient Verification of Data Authenti…",
+          "date": "2026-12-15T12:00:00+00:00",
+          "source": "CISA Advisories"
+        },
+        {
+          "title": "Siemens SIMATIC S7 PLCs Web Server",
+          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14",
+          "summary": "View CSAF Summary SIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request desynchronization when the affected devices are deployed behind an intermediate HTTP proxy. This could p…",
+          "date": "2026-12-15T12:00:00+00:00",
+          "source": "CISA Advisories"
+        },
+        {
+          "title": "Siemens SIMATIC S7-1500",
+          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
+          "summary": "View CSAF Summary SIMATIC S7-1500 devices contain two vulnerabilities in PUT/GET and BRCV SFB that could allow an unauthenticated remote attacker to disclose unintended memory contents or cause a denial-of-service condition, potentially compromising the confidentiality and availability of affected d…",
+          "date": "2026-12-15T12:00:00+00:00",
+          "source": "CISA Advisories"
+        },
+        {
+          "title": "Siemens SICAM FCM Configurator",
+          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
+          "summary": "View CSAF Summary SICAM FCM Configurator contains a Directory Path Traversal Vulnerability that allows an attacker to overwrite local files, which can lead to arbitrary code execution. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available. The fo…",
           "date": "2026-12-15T12:00:00+00:00",
           "source": "CISA Advisories"
         }
@@ -1552,6 +1552,13 @@
       "name": "Microsoft Security Blog",
       "url": "https://www.microsoft.com/en-us/security/blog/feed/",
       "articles": [
+        {
+          "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
+          "link": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
+          "summary": "Building on our December 11 customer guidance and the new agentic defenses we introduced on December 21, this post shows how Microsoft Perception and Microsoft Defender apply to the threats Microsoft Threat Intelligence reported last week. The post Turning threat intelligence into action: Strengthen…",
+          "date": "2026-12-30T21:00:00+00:00",
+          "source": "Microsoft Security Blog"
+        },
         {
           "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
           "link": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
@@ -1613,13 +1620,6 @@
           "link": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
           "summary": "Discover how Microsoft is helping organizations manage AI security risks across agents, identities, sensitive data, and cloud environments, following its recognition in the KuppingerCole Leadership Compass for AI-SPM. The post Microsoft named an Overall Leader in the KuppingerCole Analysts Leadershi…",
           "date": "2026-12-15T19:15:00+00:00",
-          "source": "Microsoft Security Blog"
-        },
-        {
-          "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
-          "link": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
-          "summary": "Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender. The post Agentic offensive framework used in…",
-          "date": "2026-12-14T18:45:07+00:00",
           "source": "Microsoft Security Blog"
         }
       ]
