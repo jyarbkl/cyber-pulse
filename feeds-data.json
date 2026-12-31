@@ -1,10 +1,17 @@
 {
-  "generated_at": "2026-12-31T18:32:53.952795+00:00",
+  "generated_at": "2026-12-31T21:39:22.668618+00:00",
   "feeds": {
     "BleepingComputer": {
       "name": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/feed/",
       "articles": [
+        {
+          "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+          "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+          "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
+          "date": "2026-12-31T20:56:54+00:00",
+          "source": "BleepingComputer"
+        },
         {
           "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
           "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
@@ -101,13 +108,6 @@
           "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
           "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
           "date": "2026-12-29T19:17:32+00:00",
-          "source": "BleepingComputer"
-        },
-        {
-          "title": "Wyoming declares state of emergency after flood of cyberattacks",
-          "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
-          "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
-          "date": "2026-12-29T16:32:43+00:00",
           "source": "BleepingComputer"
         }
       ]
@@ -1337,6 +1337,13 @@
       "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
       "articles": [
         {
+          "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+          "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-160777 Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability This type of vulnerability is a frequent attack …",
+          "date": "2026-12-31T12:00:00+00:00",
+          "source": "CISA Advisories"
+        },
+        {
           "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
           "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
           "summary": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-2026-94182 PaperCut NG/MF Weak Authentication Vulnerability CVE-2026-107101 Trelli…",
@@ -1470,20 +1477,6 @@
           "source": "CISA Advisories"
         },
         {
-          "title": "Schneider Electric Google Brotli Decoder",
-          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
-          "summary": "View CSAF Summary Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party software components, including Node.js and Mic…",
-          "date": "2026-12-15T12:00:00+00:00",
-          "source": "CISA Advisories"
-        },
-        {
-          "title": "Siemens debsbom",
-          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
-          "summary": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages. Siemens has releas…",
-          "date": "2026-12-15T12:00:00+00:00",
-          "source": "CISA Advisories"
-        },
-        {
           "title": "Siemens SIMATIC S7 PLCs Web Server",
           "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
           "summary": "View CSAF Summary SIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes through cross-site request forgery. Successful exploitation could …",
@@ -1491,9 +1484,9 @@
           "source": "CISA Advisories"
         },
         {
-          "title": "Siemens Tecnomatix Plant Simulation",
-          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
-          "summary": "View CSAF Summary Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to arbitrary code executio…",
+          "title": "Siemens debsbom",
+          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
+          "summary": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages. Siemens has releas…",
           "date": "2026-12-15T12:00:00+00:00",
           "source": "CISA Advisories"
         },
@@ -1508,6 +1501,13 @@
           "title": "Siemens WIBU CodeMeter Runtime",
           "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
           "summary": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected products and recomme…",
+          "date": "2026-12-15T12:00:00+00:00",
+          "source": "CISA Advisories"
+        },
+        {
+          "title": "Siemens Tecnomatix Plant Simulation",
+          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
+          "summary": "View CSAF Summary Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to arbitrary code executio…",
           "date": "2026-12-15T12:00:00+00:00",
           "source": "CISA Advisories"
         },
