@@ -1,10 +1,45 @@
 {
-  "generated_at": "2026-12-30T21:44:19.103499+00:00",
+  "generated_at": "2026-12-31T18:32:53.952795+00:00",
   "feeds": {
     "BleepingComputer": {
       "name": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/feed/",
       "articles": [
+        {
+          "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+          "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+          "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+          "date": "2026-12-31T16:14:11+00:00",
+          "source": "BleepingComputer"
+        },
+        {
+          "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+          "link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+          "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+          "date": "2026-12-31T15:49:47+00:00",
+          "source": "BleepingComputer"
+        },
+        {
+          "title": "Zoho confirms data breach after hackers compromise employee accounts",
+          "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+          "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+          "date": "2026-12-31T14:45:30+00:00",
+          "source": "BleepingComputer"
+        },
+        {
+          "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+          "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+          "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
+          "date": "2026-12-31T08:15:23+00:00",
+          "source": "BleepingComputer"
+        },
+        {
+          "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+          "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+          "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]",
+          "date": "2026-12-30T22:47:28+00:00",
+          "source": "BleepingComputer"
+        },
         {
           "title": "Princess Cruises phishing emails use real customer booking data",
           "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
@@ -74,41 +109,6 @@
           "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
           "date": "2026-12-29T16:32:43+00:00",
           "source": "BleepingComputer"
-        },
-        {
-          "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
-          "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-          "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
-          "date": "2026-12-29T15:00:16+00:00",
-          "source": "BleepingComputer"
-        },
-        {
-          "title": "Hidden Claude Code data collector used on less than 10% of users",
-          "link": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
-          "summary": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
-          "date": "2026-12-29T14:43:10+00:00",
-          "source": "BleepingComputer"
-        },
-        {
-          "title": "Red Hat takes Ansible Galaxy offline following security breach",
-          "link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
-          "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
-          "date": "2026-12-29T12:28:42+00:00",
-          "source": "BleepingComputer"
-        },
-        {
-          "title": "Microsoft Defender fails to block malicious sites on iPhones",
-          "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
-          "summary": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
-          "date": "2026-12-29T10:56:50+00:00",
-          "source": "BleepingComputer"
-        },
-        {
-          "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
-          "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
-          "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
-          "date": "2026-12-29T09:16:32+00:00",
-          "source": "BleepingComputer"
         }
       ]
     },
@@ -116,6 +116,20 @@
       "name": "Dark Reading",
       "url": "https://www.darkreading.com/rss.xml",
       "articles": [
+        {
+          "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
+          "link": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
+          "summary": "",
+          "date": "2026-12-31T14:30:54+00:00",
+          "source": "Dark Reading"
+        },
+        {
+          "title": "The Good News: Cybersecurity's Bright Spots in 2026",
+          "link": "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026",
+          "summary": "Industry leaders highlight AI-driven patching gains, communitywide collaboration, and a heightened public security conversation as silver linings in a rocky year.",
+          "date": "2026-12-31T14:00:00+00:00",
+          "source": "Dark Reading"
+        },
         {
           "title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
           "link": "https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation",
@@ -450,20 +464,6 @@
           "link": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
           "summary": "The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate the threat.",
           "date": "2026-12-11T18:26:41+00:00",
-          "source": "Dark Reading"
-        },
-        {
-          "title": "GitHub Tightens Security for Development Workflows, but Threats Persist",
-          "link": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
-          "summary": "GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.",
-          "date": "2026-12-11T18:24:17+00:00",
-          "source": "Dark Reading"
-        },
-        {
-          "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
-          "link": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
-          "summary": "The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.",
-          "date": "2026-12-10T21:43:49+00:00",
           "source": "Dark Reading"
         }
       ]
@@ -905,6 +905,34 @@
       "url": "https://www.securityweek.com/feed/",
       "articles": [
         {
+          "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+          "link": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+          "summary": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards. The post In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor appeared first on SecurityWee…",
+          "date": "2026-12-31T10:47:21+00:00",
+          "source": "SecurityWeek"
+        },
+        {
+          "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+          "link": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+          "summary": "CVE-2026-149566 is a high-severity authenticated command injection in sendmail workflow that leads to arbitrary command execution. The post Third VMware vCenter Flaw Flagged as Exploited in Two Months appeared first on SecurityWeek .",
+          "date": "2026-12-31T10:30:44+00:00",
+          "source": "SecurityWeek"
+        },
+        {
+          "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+          "link": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+          "summary": "Hackers compromised two employee accounts and used them to copy customer information from Zoho’s systems. The post Zoho Customer Data Exfiltrated in Social Engineering Attack appeared first on SecurityWeek .",
+          "date": "2026-12-31T10:11:07+00:00",
+          "source": "SecurityWeek"
+        },
+        {
+          "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+          "link": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+          "summary": "Agencies say DSA, old Diffie-Hellman groups and pairing-based cryptography need immediate attention, with P-256 and Ed25519 next. The post US Government Names Crypto Algorithms at Risk From AI Discoveries appeared first on SecurityWeek .",
+          "date": "2026-12-31T08:33:19+00:00",
+          "source": "SecurityWeek"
+        },
+        {
           "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
           "link": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
           "summary": "The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog. The post CISA Urges Immediate Patching of Seven Exploited Vulnerabilities appeared first on SecurityWeek .",
@@ -945,34 +973,6 @@
           "summary": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek .",
           "date": "2026-12-29T17:58:28+00:00",
           "source": "SecurityWeek"
-        },
-        {
-          "title": "CISO Conversations: James Blake, CISO of CISOs",
-          "link": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
-          "summary": "James Blake is a British – one could say ‘very British’ – cybersecurity expert. The post CISO Conversations: James Blake, CISO of CISOs appeared first on SecurityWeek .",
-          "date": "2026-12-29T13:02:30+00:00",
-          "source": "SecurityWeek"
-        },
-        {
-          "title": "Red Hat Investigating Ansible Galaxy Hack",
-          "link": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
-          "summary": "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs. The post Red Hat Investigating Ansible Galaxy Hack appeared first on SecurityWeek .",
-          "date": "2026-12-29T13:00:19+00:00",
-          "source": "SecurityWeek"
-        },
-        {
-          "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
-          "link": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
-          "summary": "An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data. The post Citrix Cloud Service Hacked via Known Apache Vulnerability appeared first on SecurityWeek .",
-          "date": "2026-12-29T10:50:00+00:00",
-          "source": "SecurityWeek"
-        },
-        {
-          "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
-          "link": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
-          "summary": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments. The post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek .",
-          "date": "2026-12-29T10:25:43+00:00",
-          "source": "SecurityWeek"
         }
       ]
     },
@@ -980,6 +980,62 @@
       "name": "The Hacker News",
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "articles": [
+        {
+          "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+          "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+          "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted it…",
+          "date": "2026-12-31T15:17:26+00:00",
+          "source": "The Hacker News"
+        },
+        {
+          "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+          "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+          "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workf…",
+          "date": "2026-12-31T11:54:01+00:00",
+          "source": "The Hacker News"
+        },
+        {
+          "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+          "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+          "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter. There…",
+          "date": "2026-12-31T08:51:31+00:00",
+          "source": "The Hacker News"
+        },
+        {
+          "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+          "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+          "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The Trellix HX Console …",
+          "date": "2026-12-31T08:48:35+00:00",
+          "source": "The Hacker News"
+        },
+        {
+          "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+          "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+          "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs classical X25519 with NIST's …",
+          "date": "2026-12-31T08:34:19+00:00",
+          "source": "The Hacker News"
+        },
+        {
+          "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+          "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+          "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight years earlier than the pla…",
+          "date": "2026-12-31T02:17:50+00:00",
+          "source": "The Hacker News"
+        },
+        {
+          "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+          "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+          "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No login credentials, including passwords and tokens, no payment c…",
+          "date": "2026-12-31T01:18:44+00:00",
+          "source": "The Hacker News"
+        },
+        {
+          "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+          "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+          "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites. I…",
+          "date": "2026-12-31T01:14:13+00:00",
+          "source": "The Hacker News"
+        },
         {
           "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
           "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
@@ -1272,62 +1328,6 @@
           "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
           "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher …",
           "date": "2026-12-25T05:46:28+00:00",
-          "source": "The Hacker News"
-        },
-        {
-          "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-          "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-          "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received conf…",
-          "date": "2026-12-24T16:02:30+00:00",
-          "source": "The Hacker News"
-        },
-        {
-          "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-          "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-          "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News ahead …",
-          "date": "2026-12-24T14:09:37+00:00",
-          "source": "The Hacker News"
-        },
-        {
-          "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-          "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-          "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of…",
-          "date": "2026-12-24T14:06:20+00:00",
-          "source": "The Hacker News"
-        },
-        {
-          "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-          "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-          "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring m…",
-          "date": "2026-12-24T09:24:19+00:00",
-          "source": "The Hacker News"
-        },
-        {
-          "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-          "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-          "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vul…",
-          "date": "2026-12-24T09:24:16+00:00",
-          "source": "The Hacker News"
-        },
-        {
-          "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-          "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-          "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, ch…",
-          "date": "2026-12-24T06:32:03+00:00",
-          "source": "The Hacker News"
-        },
-        {
-          "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-          "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-          "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-…",
-          "date": "2026-12-24T05:48:28+00:00",
-          "source": "The Hacker News"
-        },
-        {
-          "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-          "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-          "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports a…",
-          "date": "2026-12-23T19:36:16+00:00",
           "source": "The Hacker News"
         }
       ]
@@ -1781,6 +1781,13 @@
       "url": "https://isc.sans.edu/rssfeed.xml",
       "articles": [
         {
+          "title": "SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st)",
+          "link": "https://isc.sans.edu/diary/rss/33664",
+          "summary": "As I announced a few weeks ago on the podcast, my tenure as Director of the Internet Storm Center and Dean of Research for the SANS.edu college will end at the end of the year. I would like to take a moment to explain why and how the Internet Storm Center will move forward.",
+          "date": "2026-12-31T12:39:55+00:00",
+          "source": "SANS ISC"
+        },
+        {
           "title": "People Remember how you Make them Feel, (Wed, Dec 30th)",
           "link": "https://isc.sans.edu/diary/rss/33662",
           "summary": "All Human, No AI (yes spellcheck)... It has been a sincere privilege Dr J!",
@@ -1841,13 +1848,6 @@
           "link": "https://isc.sans.edu/diary/rss/33646",
           "summary": "",
           "date": "2026-12-22T02:00:02+00:00",
-          "source": "SANS ISC"
-        },
-        {
-          "title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations &#x5b;Guest Diary&#x5d;, (Mon, Dec 21st)",
-          "link": "https://isc.sans.edu/diary/rss/33644",
-          "summary": "[This is a Guest Diary by Alain Jesulus (The Tech Dr.), an ISC intern as part of the SANS.edu BACS program]",
-          "date": "2026-12-21T12:07:47+00:00",
           "source": "SANS ISC"
         }
       ]
