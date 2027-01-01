@@ -1,10 +1,17 @@
 {
-  "generated_at": "2026-12-31T21:39:22.668618+00:00",
+  "generated_at": "2027-01-01T18:46:53.059657+00:00",
   "feeds": {
     "BleepingComputer": {
       "name": "BleepingComputer",
       "url": "https://www.bleepingcomputer.com/feed/",
       "articles": [
+        {
+          "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+          "link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+          "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
+          "date": "2027-01-01T13:31:39+00:00",
+          "source": "BleepingComputer"
+        },
         {
           "title": "Virginia declares state of emergency over escalating AI cyberattacks",
           "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
@@ -101,13 +108,6 @@
           "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
           "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
           "date": "2026-12-29T20:36:45+00:00",
-          "source": "BleepingComputer"
-        },
-        {
-          "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-          "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-          "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
-          "date": "2026-12-29T19:17:32+00:00",
           "source": "BleepingComputer"
         }
       ]
@@ -981,6 +981,55 @@
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "articles": [
         {
+          "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+          "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+          "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no long…",
+          "date": "2027-01-01T11:30:00+00:00",
+          "source": "The Hacker News"
+        },
+        {
+          "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+          "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+          "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-te…",
+          "date": "2027-01-01T11:20:28+00:00",
+          "source": "The Hacker News"
+        },
+        {
+          "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+          "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+          "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently discovered that we unintentionally sent chat, project, and ar…",
+          "date": "2027-01-01T10:32:44+00:00",
+          "source": "The Hacker News"
+        },
+        {
+          "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+          "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+          "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and a…",
+          "date": "2027-01-01T07:02:29+00:00",
+          "source": "The Hacker News"
+        },
+        {
+          "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+          "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+          "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query…",
+          "date": "2027-01-01T06:54:38+00:00",
+          "source": "The Hacker News"
+        },
+        {
+          "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+          "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+          "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited Vuln…",
+          "date": "2027-01-01T05:47:13+00:00",
+          "source": "The Hacker News"
+        },
+        {
+          "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+          "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+          "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI …",
+          "date": "2027-01-01T02:03:26+00:00",
+          "source": "The Hacker News"
+        },
+        {
           "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
           "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
           "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted it…",
@@ -1280,55 +1329,6 @@
           "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian univers…",
           "date": "2026-12-25T18:28:52+00:00",
           "source": "The Hacker News"
-        },
-        {
-          "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-          "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-          "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds w…",
-          "date": "2026-12-25T17:19:21+00:00",
-          "source": "The Hacker News"
-        },
-        {
-          "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-          "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-          "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisor…",
-          "date": "2026-12-25T15:53:47+00:00",
-          "source": "The Hacker News"
-        },
-        {
-          "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-          "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-          "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its co…",
-          "date": "2026-12-25T10:01:01+00:00",
-          "source": "The Hacker News"
-        },
-        {
-          "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-          "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-          "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get pa…",
-          "date": "2026-12-25T09:15:38+00:00",
-          "source": "The Hacker News"
-        },
-        {
-          "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-          "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-          "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The ad…",
-          "date": "2026-12-25T06:53:34+00:00",
-          "source": "The Hacker News"
-        },
-        {
-          "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-          "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-          "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against…",
-          "date": "2026-12-25T06:09:38+00:00",
-          "source": "The Hacker News"
-        },
-        {
-          "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-          "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-          "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher …",
-          "date": "2026-12-25T05:46:28+00:00",
-          "source": "The Hacker News"
         }
       ]
     },
@@ -1553,6 +1553,13 @@
       "url": "https://www.microsoft.com/en-us/security/blog/feed/",
       "articles": [
         {
+          "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+          "link": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+          "summary": "AI is lowering attack costs. Learn how MAI Cyber 2 Flash in MDASH helps defenders identify vulnerabilities, expand pen testing, and optimize model costs. The post Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash appeared first on Microsoft Security Blog .",
+          "date": "2026-12-31T20:00:00+00:00",
+          "source": "Microsoft Security Blog"
+        },
+        {
           "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
           "link": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
           "summary": "Building on our December 11 customer guidance and the new agentic defenses we introduced on December 21, this post shows how Microsoft Perception and Microsoft Defender apply to the threats Microsoft Threat Intelligence reported last week. The post Turning threat intelligence into action: Strengthen…",
@@ -1613,13 +1620,6 @@
           "link": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
           "summary": "Microsoft researchers used Project Hyenas to identify and validate a use-after-free vulnerability in the Linux kernel's SMB server. The post How Project Hyenas found a missing reference in ksmbd appeared first on Microsoft Security Blog .",
           "date": "2026-12-17T21:07:16+00:00",
-          "source": "Microsoft Security Blog"
-        },
-        {
-          "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
-          "link": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
-          "summary": "Discover how Microsoft is helping organizations manage AI security risks across agents, identities, sensitive data, and cloud environments, following its recognition in the KuppingerCole Leadership Compass for AI-SPM. The post Microsoft named an Overall Leader in the KuppingerCole Analysts Leadershi…",
-          "date": "2026-12-15T19:15:00+00:00",
           "source": "Microsoft Security Blog"
         }
       ]
@@ -1781,6 +1781,13 @@
       "url": "https://isc.sans.edu/rssfeed.xml",
       "articles": [
         {
+          "title": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
+          "link": "https://isc.sans.edu/diary/rss/33666",
+          "summary": "Introduction",
+          "date": "2027-01-01T13:20:57+00:00",
+          "source": "SANS ISC"
+        },
+        {
           "title": "SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st)",
           "link": "https://isc.sans.edu/diary/rss/33664",
           "summary": "As I announced a few weeks ago on the podcast, my tenure as Director of the Internet Storm Center and Dean of Research for the SANS.edu college will end at the end of the year. I would like to take a moment to explain why and how the Internet Storm Center will move forward.",
@@ -1841,13 +1848,6 @@
           "link": "https://isc.sans.edu/diary/rss/33648",
           "summary": "Being based in Belgium, I&#;x26;#;39;m directly affected by the latest \"belgian joke\": Merely blocking a critical internet resource. From January 9, 2027, Cloudflare's public resolver (1.1.1.1) will stop giving valid answers to Belgian IP addresses[1]. The cutoff was first announced for January 2, t…",
           "date": "2026-12-22T06:48:16+00:00",
-          "source": "SANS ISC"
-        },
-        {
-          "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
-          "link": "https://isc.sans.edu/diary/rss/33646",
-          "summary": "",
-          "date": "2026-12-22T02:00:02+00:00",
           "source": "SANS ISC"
         }
       ]
